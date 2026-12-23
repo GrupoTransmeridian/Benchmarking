@@ -30,8 +30,8 @@ Crea `data/benches/<DESDE>_<HASTA>.json`:
 - `cuentas`: una entrada por cada empresa y red de `data/cuentas.json`, aunque tenga 0 posts. `seg` como número (`"2,7 M"`→2700000, `"336 mil"`→336000, `"3,3 mill."`→3300000). `exacto: true` solo en Instagram.
 - `posts`: `t` = título corto (máx. ~60 caracteres) que resuma el post. `fmt`: Imagen, Carrusel, Carrusel PDF, Video, Reel, Encuesta, Texto/enlace, Repost o Artículo. `rx/cm/sh` solo si los obtuviste. `dest: true` solo en 2-4 posts que sean buena referencia de contenido de valor para GT.
 - Genera el Excel: `python tools/excel.py data/benches/<DESDE>_<HASTA>.json` y añade al JSON `"excel":"excels/…xlsx","excelNombre":"Bench RRSS GT · …"`.
-- `python tools/build.py` para comprobar que arma sin errores.
-- Commit y push a `main`. El workflow publica la página cifrada en https://grupotransmeridian.github.io/Benchmarking/ en uno o dos minutos.
+- `python tools/build.py` para regenerar `index.html` con los datos.
+- Commit (incluye `index.html`) y push a `main`. GitHub Pages la publica en https://grupotransmeridian.github.io/Benchmarking/ en uno o dos minutos.
 
 ## 4. Responder a Juan
 En 2-3 líneas: período, total de posts, empresa más activa, cuentas que no se pudieron revisar y el link de la página. Adjunta el Excel.
