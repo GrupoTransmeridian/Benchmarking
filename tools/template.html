@@ -333,7 +333,7 @@ function renderAll(){if(!sel)return;const b=sel;const i=benches.indexOf(b);const
  $('hTitle').textContent=top?`${top[0][0]+top[0].slice(1).toLowerCase().replace(/ (\w)/g,(m,x)=>' '+x.toUpperCase())} lidera el bench del ${rng(b.desde,b.hasta)}`:`Bench del ${rng(b.desde,b.hasta)}`;
  $('hLead').textContent=`${tot} publicaciones de 16 empresas en LinkedIn, Facebook e Instagram.`+(b.nota?' '+b.nota:'');
  const delta=prev&&ptot?Math.round((tot-ptot)/ptot*100):null;
- $('kpis').innerHTML=`<div class="kpi lift" style="--c:#b2d2e5"><div class="hd"><small>Posts en total</small><b data-k="tot">0</b></div><div class="ft">${delta!=null?`<span class="chip ${delta>=0?'ok':'error'}">${delta>=0?'+':''}${delta}% vs. bench anterior</span>`:'Primer bench del historial'}</div></div>
+ $('kpis').innerHTML=`<div class="kpi lift" style="--c:#b2d2e5"><div class="hd"><small>Posts en total</small><b data-k="tot">0</b></div><div class="ft">${delta!=null?`<span class="chip ${delta>=0?'ok':'error'}">${delta>=0?'+':''}${delta}% vs. anterior</span>`:'Primer bench del historial'}</div></div>
  <div class="kpi lift" style="--c:#ffdf8c"><div class="hd"><small>Más activa</small><b>${top?esc(top[1]):'—'}</b></div><div class="ft">posts de ${top?esc(top[0]):'—'}</div></div>
  <div class="kpi lift" style="--c:#bedb84"><div class="hd"><small>Red principal</small><b>${topNet?esc(topNet[1]):'—'}</b></div><div class="ft">posts en ${topNet?esc(NETL[topNet[0]]||topNet[0]):'—'}</div></div>`;
  count(document.querySelector('[data-k=tot]'),tot);
