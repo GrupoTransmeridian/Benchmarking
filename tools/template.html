@@ -414,7 +414,7 @@ addEventListener('scroll',()=>$('topbar').classList.toggle('scrolled',scrollY>8)
 {const today=new Date();today.setHours(0,0,0,0);const mon=d=>{const x=new Date(d);x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
  const preset=p=>{let a,b;const t=new Date(today);if(p==='last'){a=mon(t);a.setDate(a.getDate()-7);b=new Date(a);b.setDate(b.getDate()+6)}else if(p==='this'){a=mon(t);b=t}else{a=new Date(t);a.setDate(a.getDate()-1);b=a}$('desde').value=ymd(a);$('hasta').value=ymd(b);upd()};
  const PID='019ff9e1-aa25-7568-bf41-cbc2e459d290';
- const msg=()=>`Corre el bench RRSS de la competencia del ${$('desde').value} al ${$('hasta').value}. Sigue las instrucciones de INSTRUCCIONES.md del repositorio GrupoTransmeridian/benchmarking (adjúntalo con permiso de escritura): recopila todo desde mi Chrome, guarda los datos y el Excel en el repo y avísame cuando la página esté actualizada.`;
+ const msg=()=>`Corre el bench RRSS de la competencia del ${$('desde').value} al ${$('hasta').value}. Sigue las instrucciones de INSTRUCCIONES.md del repositorio GrupoTransmeridian/Benchmarking (adjúntalo con permiso de escritura): recopila todo desde mi Chrome, guarda los datos y el Excel en el repo y avísame cuando la página esté actualizada.`;
  function upd(){const ok=$('desde').value&&$('hasta').value&&$('desde').value<=$('hasta').value;$('ask').href=ok?'claude://claude.ai/project/'+PID+'?q='+encodeURIComponent(msg()):'#';$('ask').toggleAttribute('aria-disabled',!ok);$('askNote').textContent=ok?'':'Revisa las fechas.'}
  document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>preset(b.dataset.p)));
  ['desde','hasta'].forEach(i=>$(i).addEventListener('input',upd));$('hasta').max=ymd(today);preset('last');

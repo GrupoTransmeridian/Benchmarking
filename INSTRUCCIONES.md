@@ -1,11 +1,11 @@
 # Instrucciones para Claude: correr un bench
 
 Juan (marketing de Grupo Transmeridian) pide un bench con un mensaje como:
-«Corre el bench RRSS del AAAA-MM-DD al AAAA-MM-DD siguiendo INSTRUCCIONES.md de GrupoTransmeridian/benchmarking».
+«Corre el bench RRSS del AAAA-MM-DD al AAAA-MM-DD siguiendo INSTRUCCIONES.md de GrupoTransmeridian/Benchmarking».
 El bench **solo recopila**: todos los posts de las 16 empresas en el período, sin filtrar por criterio, y sus seguidores.
 
 ## 1. Preparar
-- Adjunta el repo `GrupoTransmeridian/benchmarking` con permiso de escritura y clónalo.
+- Adjunta el repo `GrupoTransmeridian/Benchmarking` con permiso de escritura y clónalo.
 - Cuentas y URLs: `data/cuentas.json` (`urls[EMPRESA][RED]`).
 - Usa **Claude in Chrome** (el Chrome de Juan, ya con sesión en LinkedIn, Facebook e Instagram). Si pide elegir navegador: Browser 2 (Windows), deviceId `f79f4b4d-9206-4ef2-a657-7396a8053538`. Abre una pestaña propia y ciérrala al final. **No uses Apify** salvo que Juan lo pida (y solo extractores oficiales o gratuitos).
 
@@ -31,7 +31,7 @@ Crea `data/benches/<DESDE>_<HASTA>.json`:
 - `posts`: `t` = título corto (máx. ~60 caracteres) que resuma el post. `fmt`: Imagen, Carrusel, Carrusel PDF, Video, Reel, Encuesta, Texto/enlace, Repost o Artículo. `rx/cm/sh` solo si los obtuviste. `dest: true` solo en 2-4 posts que sean buena referencia de contenido de valor para GT.
 - Genera el Excel: `python tools/excel.py data/benches/<DESDE>_<HASTA>.json` y añade al JSON `"excel":"excels/…xlsx","excelNombre":"Bench RRSS GT · …"`.
 - `python tools/build.py` para comprobar que arma sin errores.
-- Commit y push a `main`. El workflow publica la página cifrada en https://grupotransmeridian.github.io/benchmarking/ en uno o dos minutos.
+- Commit y push a `main`. El workflow publica la página cifrada en https://grupotransmeridian.github.io/Benchmarking/ en uno o dos minutos.
 
 ## 4. Responder a Juan
 En 2-3 líneas: período, total de posts, empresa más activa, cuentas que no se pudieron revisar y el link de la página. Adjunta el Excel.
