@@ -1,0 +1,4 @@
+await new Promise(r=>setTimeout(r,4000));const A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';const ts=sc=>{let n=0n;for(const c of sc.slice(0,11))n=n*64n+BigInt(A.indexOf(c));return Number(n>>23n)+1314220021721};
+const seen=new Map();for(const a of document.querySelectorAll('a[href*="/p/"],a[href*="/reel/"]')){const sc=a.getAttribute('href').split('/').filter(Boolean).pop();if(seen.has(sc))continue;const ms=ts(sc);const img=a.querySelector('img');seen.set(sc,new Date(ms-18e6).toISOString().slice(0,16)+'|'+a.getAttribute('href')+'|'+((img&&img.alt)||'').slice(0,70))}
+const fol=[...document.querySelectorAll('span[title]')].map(s=>s.title).find(t=>/^[\d.,]+$/.test(t));
+(fol+'\n'+[...seen.values()].sort().reverse().filter(x=>x.slice(0,10)>=DESDE&&x.slice(0,10)<=HASTA).join('\n')).slice(0,995)

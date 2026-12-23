@@ -101,6 +101,7 @@ h1.t{line-height:1.04;font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;col
 .go .sh{position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.6) 50%,transparent 70%);transform:translateX(-100%)}
 .go.busy .sh{animation:shine 1.4s infinite}
 @keyframes shine{to{transform:translateX(100%)}}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.row2 .btn{min-height:42px;font-size:12.5px}
 .queue{display:flex;flex-direction:column;margin-top:12px}
 .q{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px}
 .q:last-child{border-bottom:0}
@@ -113,10 +114,21 @@ h1.t{line-height:1.04;font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;col
   <div class="hgrid">
    <div class="kpis reveal" style="--d:.21s" id="kpis"></div>
    <div class="card form reveal" style="--d:.28s" id="infoCard">
-    <h2>Último bench</h2>
-    <p class="note" style="margin:0" id="infoTxt">Cargando…</p>
+    <h2>Nuevo bench</h2>
+    <p class="note" style="margin:0">Elige las fechas y pídeselo a Claude: se abre el proyecto de GT en Claude con la instrucción lista, solo presionas Enter. Claude lo recopila desde tu Chrome y actualiza esta página.</p>
+    <div class="dates">
+     <label><span class="lab">Desde</span><input type="date" id="desde"></label>
+     <label><span class="lab">Hasta</span><input type="date" id="hasta"></label>
+    </div>
+    <div class="chips">
+     <button type="button" data-p="last">Semana pasada</button>
+     <button type="button" data-p="this">Esta semana a hoy</button>
+     <button type="button" data-p="yest">Solo ayer</button>
+    </div>
+    <a class="btn pri go" id="ask" href="#"><span class="sh"></span><span>Pedir bench a Claude</span></a>
+    <div class="row2"><button type="button" class="btn" id="copy">Copiar instrucción</button><a class="btn" id="web" href="https://claude.ai/project/019ff9e1-aa25-7568-bf41-cbc2e459d290" target="_blank" rel="noopener">Abrir Claude en la web</a></div>
+    <p class="note" id="askNote" style="margin:10px 0 0"></p>
     <div class="queue" id="queue"></div>
-    <a class="btn pri go" id="infoDl" href="#" download hidden style="margin-top:14px"><span class="sh"></span><span>Descargar Excel</span></a>
    </div>
   </div>
  </div>
@@ -397,14 +409,25 @@ function getFile(b,btn){if(!b?.excel)return;const a=document.createElement('a');
 $('dl').addEventListener('click',()=>{if(sel?.excel)getFile(sel,$('dl'))});
 
 addEventListener('scroll',()=>$('topbar').classList.toggle('scrolled',scrollY>8),{passive:true});
+
+/* pedir bench */
+{const today=new Date();today.setHours(0,0,0,0);const mon=d=>{const x=new Date(d);x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
+ const preset=p=>{let a,b;const t=new Date(today);if(p==='last'){a=mon(t);a.setDate(a.getDate()-7);b=new Date(a);b.setDate(b.getDate()+6)}else if(p==='this'){a=mon(t);b=t}else{a=new Date(t);a.setDate(a.getDate()-1);b=a}$('desde').value=ymd(a);$('hasta').value=ymd(b);upd()};
+ const PID='019ff9e1-aa25-7568-bf41-cbc2e459d290';
+ const msg=()=>`Corre el bench RRSS de la competencia del ${$('desde').value} al ${$('hasta').value}. Sigue las instrucciones de INSTRUCCIONES.md del repositorio GrupoTransmeridian/benchmarking (adjúntalo con permiso de escritura): recopila todo desde mi Chrome, guarda los datos y el Excel en el repo y avísame cuando la página esté actualizada.`;
+ function upd(){const ok=$('desde').value&&$('hasta').value&&$('desde').value<=$('hasta').value;$('ask').href=ok?'claude://claude.ai/project/'+PID+'?q='+encodeURIComponent(msg()):'#';$('ask').toggleAttribute('aria-disabled',!ok);$('askNote').textContent=ok?'':'Revisa las fechas.'}
+ document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>preset(b.dataset.p)));
+ ['desde','hasta'].forEach(i=>$(i).addEventListener('input',upd));$('hasta').max=ymd(today);preset('last');
+ $('ask').addEventListener('click',()=>{$('askNote').textContent='Si no se abrió la app de Claude, usa «Copiar instrucción» y pégala en Claude en la web.'});
+ $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg());$('copy').textContent='Copiada ✓'}catch(e){$('askNote').textContent=msg()}setTimeout(()=>$('copy').textContent='Copiar instrucción',1800)});
+}
 /* boot */
 {const D=(window.BENCH_DATA||[]).slice().sort((x,y)=>y.desde.localeCompare(x.desde));benches=D;mergePosts();
  $('dot').classList.remove('off');$('liveTxt').textContent='Actualizado '+(window.BENCH_UPDATED||'');
  if(!benches.length){$('bars').innerHTML='<div class="empty">Todavía no hay benchs.</div>'}
  else{let want;try{want=localStorage.getItem('benchSel')}catch(e){}if(!want||!benches.some(b=>b.id===want))want=benches[0].id;pick(want);renderHist();renderFiles();
-  const L=benches[0];$('infoTxt').textContent=`Del ${rng(L.desde,L.hasta)}: ${L.total??''} posts de 16 empresas en LinkedIn, Facebook e Instagram.`;
-  $('queue').innerHTML=benches.slice(0,4).map(b=>`<div class="q"><span>${esc(rng(b.desde,b.hasta))}</span><span class="chip ok">${esc(b.total??'')} posts</span></div>`).join('');
-  if(L.excel){const x=$('infoDl');x.href=L.excel;x.download=L.excel.split('/').pop();x.hidden=false}}}
+  const L=benches[0];
+  $('queue').innerHTML=benches.slice(0,4).map(b=>`<div class="q"><span>${esc(rng(b.desde,b.hasta))}</span><span class="chip ok">${esc(b.total??'')} posts</span></div>`).join('');}}
 }
 </script>
 </body>

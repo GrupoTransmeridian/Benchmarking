@@ -1590,5 +1590,7 @@
    "dest": false,
    "rx": 51
   }
- ]
+ ],
+ "excel": "excels/Bench_RRSS_GT_30-6dic.xlsx",
+ "excelNombre": "Bench RRSS GT · 30-6 dic"
 }

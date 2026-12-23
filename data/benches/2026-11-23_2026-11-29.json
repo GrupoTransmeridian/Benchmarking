@@ -1800,5 +1800,7 @@
    "dest": false,
    "rx": 75
   }
- ]
+ ],
+ "excel": "excels/Bench_RRSS_GT_23-29nov.xlsx",
+ "excelNombre": "Bench RRSS GT · 23-29 nov"
 }
