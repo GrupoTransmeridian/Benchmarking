@@ -116,7 +116,7 @@ h1.t{line-height:1.04;font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;col
    <div class="kpis reveal" style="--d:.21s" id="kpis"></div>
    <div class="card form reveal" style="--d:.28s" id="infoCard">
     <h2>Nuevo bench</h2>
-    <p class="note" style="margin:0">Elige las fechas y pídeselo a Claude: se abre el proyecto de GT en Claude con la instrucción lista, solo presionas Enter. Claude lo recopila desde tu Chrome y actualiza esta página.</p>
+    <p class="note" style="margin:0">Elige las fechas y pulsa el botón: se abre GitHub con el pedido listo, solo dale «Create». Claude revisa los pedidos cada hora (lun–vie, 9:40 a 17:40), corre el bench desde tu Chrome, actualiza esta página y te avisa por correo.</p>
     <div class="dates">
      <label><span class="lab">Desde</span><input type="date" id="desde"></label>
      <label><span class="lab">Hasta</span><input type="date" id="hasta"></label>
@@ -126,8 +126,8 @@ h1.t{line-height:1.04;font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;col
      <button type="button" data-p="this">Esta semana a hoy</button>
      <button type="button" data-p="yest">Solo ayer</button>
     </div>
-    <a class="btn pri go" id="ask" href="#"><span class="sh"></span><span>Pedir bench a Claude</span></a>
-    <div class="row2"><button type="button" class="btn" id="copy">Copiar instrucción</button><a class="btn" id="web" href="https://claude.ai/project/019ff9e1-aa25-7568-bf41-cbc2e459d290" target="_blank" rel="noopener">Abrir Claude en la web</a></div>
+    <a class="btn pri go" id="ask" href="#"><span class="sh"></span><span>Pedir bench</span></a>
+    <div class="row2"><a class="btn" href="https://github.com/GrupoTransmeridian/Benchmarking/issues" target="_blank" rel="noopener">Ver pedidos</a><button type="button" class="btn" id="copy">Copiar instrucción</button></div>
     <p class="note" id="askNote" style="margin:10px 0 0"></p>
     </div>
   </div>
@@ -391,10 +391,10 @@ addEventListener('scroll',()=>$('topbar').classList.toggle('scrolled',scrollY>8)
  const preset=p=>{let a,b;const t=new Date(today);if(p==='last'){a=mon(t);a.setDate(a.getDate()-7);b=new Date(a);b.setDate(b.getDate()+6)}else if(p==='this'){a=mon(t);b=t}else{a=new Date(t);a.setDate(a.getDate()-1);b=a}$('desde').value=ymd(a);$('hasta').value=ymd(b);upd()};
  const PID='019ff9e1-aa25-7568-bf41-cbc2e459d290';
  const msg=()=>`Corre el bench RRSS de la competencia del ${$('desde').value} al ${$('hasta').value}. Sigue las instrucciones de INSTRUCCIONES.md del repositorio GrupoTransmeridian/Benchmarking (adjúntalo con permiso de escritura): recopila todo desde mi Chrome, guarda los datos y el Excel en el repo y avísame cuando la página esté actualizada.`;
- function upd(){const ok=$('desde').value&&$('hasta').value&&$('desde').value<=$('hasta').value;$('ask').href=ok?'claude://claude.ai/project/'+PID+'?q='+encodeURIComponent(msg()):'#';$('ask').toggleAttribute('aria-disabled',!ok);$('askNote').textContent=ok?'':'Revisa las fechas.'}
+ function upd(){const ok=$('desde').value&&$('hasta').value&&$('desde').value<=$('hasta').value;$('ask').href=ok?'https://github.com/GrupoTransmeridian/Benchmarking/issues/new?title='+encodeURIComponent('Bench '+$('desde').value+' al '+$('hasta').value)+'&body='+encodeURIComponent('Pedido desde la página del benchmark.\n\nDesde: '+$('desde').value+'\nHasta: '+$('hasta').value+'\n\nClaude lo recoge en su siguiente revisión (cada hora, lun–vie 9:40–17:40), corre el bench siguiendo INSTRUCCIONES.md y cierra este pedido al terminar.'):'#';$('ask').toggleAttribute('aria-disabled',!ok);$('askNote').textContent=ok?'':'Revisa las fechas.'}
  document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>preset(b.dataset.p)));
  ['desde','hasta'].forEach(i=>$(i).addEventListener('input',upd));$('hasta').max=ymd(today);preset('last');
- $('ask').addEventListener('click',()=>{$('askNote').textContent='Si no se abrió la app de Claude, usa «Copiar instrucción» y pégala en Claude en la web.'});
+ $('ask').target='_blank';$('ask').rel='noopener';$('ask').addEventListener('click',()=>{$('askNote').textContent='Al crear el pedido en GitHub, Claude lo recoge en la siguiente hora y te avisa por correo al terminar.'});
  $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg());$('copy').textContent='Copiada ✓'}catch(e){$('askNote').textContent=msg()}setTimeout(()=>$('copy').textContent='Copiar instrucción',1800)});
 }
 $('moreF').addEventListener('click',()=>{showAll=!showAll;renderFiles()});

@@ -1,5 +1,7 @@
 # Instrucciones para Claude: correr un bench
 
+Los pedidos llegan como *issues* de este repo con título `Bench AAAA-MM-DD al AAAA-MM-DD` (los crea el botón «Pedir bench» de la página). Al terminar, comenta el resumen en el issue y ciérralo.
+
 Juan (marketing de Grupo Transmeridian) pide un bench con un mensaje como:
 «Corre el bench RRSS del AAAA-MM-DD al AAAA-MM-DD siguiendo INSTRUCCIONES.md de GrupoTransmeridian/Benchmarking».
 El bench **solo recopila**: todos los posts de las 16 empresas en el período, sin filtrar por criterio, y sus seguidores.
