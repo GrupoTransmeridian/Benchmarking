@@ -68,7 +68,7 @@ a{color:var(--cobalt)}
 <div class="topbar" id="topbar"><div class="wrap">
   <a class="brand" href="#inicio"><img src="assets/logo-gt.png" alt="Grupo Transmeridian"></a>
   <span class="app">Benchmark de redes</span>
-  <nav aria-label="Secciones"><a href="#inicio">Semana</a><a href="#historial">Historial</a><a href="#publicaciones">Posts</a><a href="#excels">Excel</a></nav>
+  <nav aria-label="Secciones"><a href="#inicio">Semana</a><a href="#seguidores">Seguidores</a><a href="#destacadas">Destacadas</a><a href="#excels">Excel</a></nav>
   <span class="live"><i class="off" id="dot"></i><span id="liveTxt">Conectando…</span></span>
 </div></div>
 
@@ -129,8 +129,7 @@ h1.t{line-height:1.04;font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;col
     <a class="btn pri go" id="ask" href="#"><span class="sh"></span><span>Pedir bench a Claude</span></a>
     <div class="row2"><button type="button" class="btn" id="copy">Copiar instrucción</button><a class="btn" id="web" href="https://claude.ai/project/019ff9e1-aa25-7568-bf41-cbc2e459d290" target="_blank" rel="noopener">Abrir Claude en la web</a></div>
     <p class="note" id="askNote" style="margin:10px 0 0"></p>
-    <div class="queue" id="queue"></div>
-   </div>
+    </div>
   </div>
  </div>
 </header>
@@ -200,34 +199,23 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
  </div>
 </section>
 
-<section>
+<section id="seguidores">
  <div class="wrap">
-  <div class="sh2"><div><h2>Seguidores y frecuencia</h2><p id="folSub">Seguidores al cierre del bench y cuánto subieron o bajaron frente al bench anterior.</p></div>
-   <div class="seg2" role="group" aria-label="Red social de seguidores"><button type="button" data-fn="" aria-pressed="true">Todas</button><button type="button" data-fn="LINKEDIN" aria-pressed="false">LinkedIn</button><button type="button" data-fn="FACEBOOK" aria-pressed="false">Facebook</button><button type="button" data-fn="INSTAGRAM" aria-pressed="false">Instagram</button></div></div>
-  <div class="scroll tbl"><table class="stack" id="folT"><thead><tr><th>Empresa</th><th>Red</th><th class="n">Posts</th><th class="n">Posts bench anterior</th><th class="n">Seguidores</th><th class="n">Variación</th><th class="n">%</th></tr></thead><tbody></tbody></table></div>
+  <div class="sh2"><div><h2>Seguidores</h2><p id="folSub">Seguidores al cierre del bench y cuánto subieron o bajaron frente al bench anterior.</p></div>
+   <div class="seg2" role="group" aria-label="Red social de seguidores"><button type="button" data-fn="LINKEDIN" aria-pressed="true">LinkedIn</button><button type="button" data-fn="FACEBOOK" aria-pressed="false">Facebook</button><button type="button" data-fn="INSTAGRAM" aria-pressed="false">Instagram</button><button type="button" data-fn="" aria-pressed="false">Todas</button></div></div>
+  <div class="scroll tbl"><table class="stack" id="folT"><thead><tr><th>Empresa</th><th>Red</th><th class="n">Seguidores</th><th class="n">Variación</th><th class="n">%</th><th class="n">Tendencia</th></tr></thead><tbody></tbody></table></div>
   <p class="note" id="folNote" style="margin:10px 4px 0"></p>
  </div>
 </section>
 
-<section>
+<section id="destacadas">
  <div class="wrap">
   <div class="sh2"><div><h2>Publicaciones destacadas</h2><p>Las de más interacciones (reacciones, comentarios y compartidos) y las marcadas como referencia para GT.</p></div></div>
   <div class="tops" id="tops"></div>
  </div>
 </section>
 
-<section id="publicaciones">
- <div class="wrap">
-  <div class="sh2"><div><h2>Todas las publicaciones</h2><p id="allSub">Cada post registrado, con su enlace.</p></div></div>
-  <div class="fil">
-   <input id="q" type="search" placeholder="Buscar por título" aria-label="Buscar por título">
-   <select id="fE" aria-label="Empresa"><option value="">Todas las empresas</option></select>
-   <select id="fR" aria-label="Red social"><option value="">Todas las redes</option><option>LINKEDIN</option><option>FACEBOOK</option><option>INSTAGRAM</option></select>
-   <select id="fF" aria-label="Formato"><option value="">Todos los formatos</option></select>
-  </div>
-  <div class="scroll tbl"><table class="stack" id="postT"><thead><tr><th>Fecha</th><th>Empresa</th><th>Red</th><th>Publicación</th><th>Formato</th><th class="n">Interacciones</th></tr></thead><tbody></tbody></table></div>
- </div>
-</section>
+
 
 <style>
 .seg2{display:inline-flex;gap:3px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff}
@@ -250,19 +238,13 @@ td.hot{color:var(--cobalt)}
 .file:hover{transform:translateY(-4px);box-shadow:var(--sh-3)}.file:hover::after{opacity:1}.file:hover .hd::after{transform:scale(1.25)}
 .file:hover .ft .btn{background:var(--sun);color:var(--sun-ink)}
 </style>
-<section id="historial">
- <div class="wrap">
-  <div class="sh2"><div><h2>Historial semana a semana</h2><p id="histSub">Seguidores y frecuencia de publicación de cada cuenta en todos los benchs guardados.</p></div>
-   <div class="ctl"><div class="seg2" role="group" aria-label="Qué ver"><button type="button" data-v="seg" aria-pressed="true">Seguidores</button><button type="button" data-v="pub" aria-pressed="false">Publicaciones</button></div>
-   <div class="seg2" role="group" aria-label="Red social"><button type="button" data-n="LINKEDIN" aria-pressed="true">LinkedIn</button><button type="button" data-n="FACEBOOK" aria-pressed="false">Facebook</button><button type="button" data-n="INSTAGRAM" aria-pressed="false">Instagram</button></div></div></div>
-  <div class="scroll tbl"><table id="histT"><thead></thead><tbody></tbody></table></div>
- </div>
-</section>
+
 
 <section id="excels">
  <div class="wrap">
   <div class="sh2"><div><h2>Archivo de Excel</h2><p>El bench de cada semana en el formato de trabajo: hoja de la semana con el post destacado por día, detalle de todos los posts y resumen.</p></div></div>
   <div class="files" id="files"></div>
+  <div style="text-align:center;margin-top:16px"><button class="btn" id="moreF" type="button" hidden>Ver todas</button></div>
  </div>
 </section>
 </main>
@@ -299,7 +281,7 @@ const short=n=>n==null?'—':n>=1e6?(n/1e6).toLocaleString('es-PE',{maximumFract
 const ix=p=>(p.rx??0)+(p.cm??0)+(p.sh??0);
 const hasIx=p=>p.rx!=null||p.cm!=null||p.sh!=null;
 
-let fn='';let db=null,benches=[],sel=null,posts=[],prevPosts=[],allPosts=[],requests=[],hv='seg',hn='LINKEDIN';
+let fn='LINKEDIN';let db=null,benches=[],sel=null,posts=[],prevPosts=[],allPosts=[],requests=[],hv='seg',hn='LINKEDIN';
 let colPosts=[];function mergePosts(){allPosts=colPosts.concat(benches.flatMap(b=>(b.posts||[]).map(p=>({...p,bench:b.id}))))}
 function cmap(b,list){const m=counts(list);if(b&&(b.cuentas||[]).some(a=>a.n!=null))for(const a of b.cuentas)if(a.n!=null)m[a.e+'|'+a.r]=Math.max(a.n,m[a.e+'|'+a.r]||0);return m}
 function splitPosts(){if(!sel)return;const i=benches.indexOf(sel);const prev=benches[i+1];posts=allPosts.filter(p=>p.bench===sel.id);prevPosts=prev?allPosts.filter(p=>p.bench===prev.id):[]}
@@ -356,28 +338,20 @@ function renderAll(){if(!sel)return;const b=sel;const i=benches.indexOf(b);const
  $('folT').tBodies[0].innerHTML=rows.map(a=>{const k=a.e+'|'+a.r,p=PF[k];let dv='<span class="na">—</span>',pv='<span class="na">—</span>';
   if(p&&a.seg!=null&&p.seg!=null){const d=a.seg-p.seg,v=p.seg?d/p.seg*100:0,ex=a.exacto&&p.exacto,cls=d>0?'pos':d<0?'neg':'na',ar=d>0?'▲':d<0?'▼':'•',ap=ex?'':'≈ ';if(!ex)approx=true;
    dv=`<span class="${cls}">${ap}${ar} ${d>0?'+':d<0?'−':''}${nf(Math.abs(d))}</span>`;pv=`<span class="chip ${d>0?'ok':d<0?'error':'dup'}">${ap}${d>0?'+':d<0?'−':''}${Math.abs(v).toFixed(2)}%</span>`}
-  return `<tr><td><span class="co"><i style="background:#${esc(COL[a.e]||'999')}"></i>${esc(a.e)}</span></td><td>${esc(NETL[a.r]||a.r)}</td><td class="n">${c[k]||0}</td><td class="n">${prev?(pc[k]||0):'—'}</td><td class="n">${a.exacto?nf(a.seg):short(a.seg)}</td><td class="n">${dv}</td><td class="n">${pv}</td></tr>`}).join('')||'<tr><td colspan="7" class="na">Sin datos de seguidores.</td></tr>';
+  return `<tr><td><span class="co"><i style="background:#${esc(COL[a.e]||'999')}"></i>${esc(a.e)}</span></td><td>${esc(NETL[a.r]||a.r)}</td><td class="n">${a.exacto?nf(a.seg):short(a.seg)}</td><td class="n">${dv}</td><td class="n">${pv}</td><td class="n">${spark(benches.slice().reverse().map(bb=>((bb.cuentas||[]).find(x=>x.e===a.e&&x.r===a.r)||{}).seg??null))}</td></tr>`}).join('')||'<tr><td colspan="6" class="na">Sin datos de seguidores.</td></tr>';
  $('folNote').textContent=!prev?'Es el primer bench del historial: la variación aparece desde el siguiente.':approx?'≈ La variación es aproximada cuando la plataforma muestra la cifra redondeada (LinkedIn y Facebook revisados desde Chrome). En Instagram es exacta.':'';
  $('folSub').textContent=prev?`Seguidores al ${fd(b.hasta)} y cuánto subieron o bajaron frente al bench del ${rng(prev.desde,prev.hasta)}.`:'Seguidores al cierre del bench.';
 
  /* tops */
  const withIx=posts.filter(hasIx).sort((x,y)=>ix(y)-ix(x)).slice(0,6);
  const dest=posts.filter(p=>p.dest&&!withIx.includes(p));
- const T=[...withIx,...dest].slice(0,9);
+ const T=[...dest.slice(0,1),...withIx].slice(0,4);
  $('tops').innerHTML=T.length?T.map((p,j)=>`<a class="tcard reveal" style="--d:${j*.06}s;--c:#${esc(COL[p.e]||'b2d2e5')}" href="${/^https:\/\//.test(p.url)?esc(p.url):'#'}" target="_blank" rel="noopener"><div class="meta"><span>${esc(NETL[p.r]||p.r)} · ${esc(fd(p.f))}</span><span class="co" style="text-transform:none;letter-spacing:0;font-size:13px;color:var(--ink)"><i style="background:#${esc(COL[p.e]||'999')}"></i>${esc(p.e)}</span></div><h3>${esc(p.t)}${p.dest?'<span class="star">Referencia GT</span>':''}</h3><div class="ix">${hasIx(p)?(p.cm==null&&p.sh==null?`<span>${nf(p.rx)} interacciones</span>`:`<span>${nf(p.rx??0)} reacciones</span><span>${nf(p.cm??0)} comentarios</span><span>${nf(p.sh??0)} compartidos</span>`):`<span>${esc(p.fmt||'Post')}</span>`}</div></a>`).join(''):'<div class="empty">Aún no hay posts en este bench.</div>';
 
- /* filters */
- const fE=$('fE'),fF=$('fF');const ev=fE.value,fv=fF.value;
- fE.innerHTML='<option value="">Todas las empresas</option>'+CO.map(([e])=>`<option ${e===ev?'selected':''}>${esc(e)}</option>`).join('');
- const fmts=[...new Set(posts.map(p=>p.fmt).filter(Boolean))].sort();
- fF.innerHTML='<option value="">Todos los formatos</option>'+fmts.map(f=>`<option ${f===fv?'selected':''}>${esc(f)}</option>`).join('');
- renderPosts()}
 
-function renderPosts(){const q=$('q').value.trim().toLowerCase(),e=$('fE').value,r=$('fR').value,f=$('fF').value;
- const L=posts.filter(p=>(!q||(p.t||'').toLowerCase().includes(q))&&(!e||p.e===e)&&(!r||p.r===r)&&(!f||p.fmt===f)).sort((x,y)=>(y.f||'').localeCompare(x.f||'')||ORD[x.e]-ORD[y.e]);
- $('allSub').textContent=`${L.length} de ${posts.length} posts.`;
- $('postT').tBodies[0].innerHTML=L.map(p=>`<tr><td>${esc(fd(p.f))}</td><td><span class="co"><i style="background:#${esc(COL[p.e]||'999')}"></i>${esc(p.e)}</span></td><td>${esc(NETL[p.r]||p.r)}</td><td>${/^https:\/\//.test(p.url)?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`:esc(p.t)}${p.dest?'<span class="star">Ref.</span>':''}</td><td>${esc(p.fmt||'')}</td><td class="n">${hasIx(p)?nf(ix(p)):'—'}</td></tr>`).join('')||'<tr><td colspan="6" class="na">No hay posts con esos filtros.</td></tr>'}
-['q','fE','fR','fF'].forEach(id=>$(id).addEventListener('input',renderPosts));
+ }
+
+
 
 
 document.querySelectorAll('[data-fn]').forEach(b=>b.addEventListener('click',()=>{fn=b.dataset.fn;document.querySelectorAll('[data-fn]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderAll()}));
@@ -398,11 +372,12 @@ function renderHist(){const T=$('histT');if(!T)return;const B=benches.slice().re
   const ns=B.map(b=>cmap(b,allPosts.filter(p=>p.bench===b.id))[e+'|'+hn]||0);const totD=B.reduce((s,b)=>s+days(b),0);const avg=ns.reduce((a,b)=>a+b,0)/totD*7;const mx=Math.max(...ns);
   return `<tr><td><span class="co"><i style="background:#${esc(COL[e])}"></i>${esc(e)}</span></td>${ns.map(n=>`<td class="n ${n&&n===mx?'hot':''}">${n}</td>`).join('')}<td class="n"><b>${avg.toLocaleString('es-PE',{maximumFractionDigits:1})}</b></td></tr>`}).join('');
  $('histSub').textContent=hv==='seg'?'Seguidores de cada cuenta al cierre de cada bench. El cambio porcentual solo se calcula con cifras exactas (Instagram y benchs hechos con Apify).':'Posts por bench. Como los benchs pueden cubrir distinta cantidad de días, el promedio se lleva a 7 días.'}
-document.querySelectorAll('[data-v]').forEach(b=>b.addEventListener('click',()=>{hv=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist()}));
-document.querySelectorAll('[data-n]').forEach(b=>b.addEventListener('click',()=>{hn=b.dataset.n;document.querySelectorAll('[data-n]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist()}));
+if(0)document.querySelectorAll('[data-v]').forEach(b=>b.addEventListener('click',()=>{hv=b.dataset.v;if(0)document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist()}));
+if(0)document.querySelectorAll('[data-n]').forEach(b=>b.addEventListener('click',()=>{hn=b.dataset.n;if(0)document.querySelectorAll('[data-n]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist()}));
 
 /* archivo */
-function renderFiles(){const F=benches.filter(b=>b.excel);$('files').innerHTML=F.length?F.map((b,j)=>`<div class="file reveal" style="--d:${j*.06}s;--c:${['#bedb84','#b2d2e5','#ffdf8c'][j%3]}"><div class="hd"><small>Bench semanal · Excel</small><b>${esc(b.excelNombre||b.excel.split('/').pop())}</b></div><div class="ft"><span>${esc(rng(b.desde,b.hasta))}${b.total!=null?' · '+esc(b.total)+' posts':''}</span><button class="btn" type="button" data-f="${esc(b.id)}">Descargar →</button></div></div>`).join(''):'<div class="empty">Aún no hay archivos.</div>';
+let showAll=false;function renderFiles(){const F0=benches.filter(b=>b.excel);const F=showAll?F0:F0.slice(0,3);$('files').innerHTML=F.length?F.map((b,j)=>`<div class="file reveal" style="--d:${j*.06}s;--c:${['#bedb84','#b2d2e5','#ffdf8c'][j%3]}"><div class="hd"><small>Bench semanal · Excel</small><b>${esc(b.excelNombre||b.excel.split('/').pop())}</b></div><div class="ft"><span>${esc(rng(b.desde,b.hasta))}${b.total!=null?' · '+esc(b.total)+' posts':''}</span><button class="btn" type="button" data-f="${esc(b.id)}">Descargar →</button></div></div>`).join(''):'<div class="empty">Aún no hay archivos.</div>';
+ $('moreF').hidden=F0.length<=3;$('moreF').textContent=showAll?'Ver menos':`Ver las ${F0.length} semanas`;
  $('files').querySelectorAll('[data-f]').forEach(x=>x.addEventListener('click',()=>getFile(benches.find(b=>b.id===x.dataset.f),x)))}
 function getFile(b,btn){if(!b?.excel)return;const a=document.createElement('a');a.href=b.excel;a.download=b.excel.split('/').pop();document.body.appendChild(a);a.click();a.remove();const t=btn.textContent;btn.textContent='Descargando ✓';setTimeout(()=>btn.textContent=t,1800)}
 
@@ -422,13 +397,13 @@ addEventListener('scroll',()=>$('topbar').classList.toggle('scrolled',scrollY>8)
  $('ask').addEventListener('click',()=>{$('askNote').textContent='Si no se abrió la app de Claude, usa «Copiar instrucción» y pégala en Claude en la web.'});
  $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg());$('copy').textContent='Copiada ✓'}catch(e){$('askNote').textContent=msg()}setTimeout(()=>$('copy').textContent='Copiar instrucción',1800)});
 }
+$('moreF').addEventListener('click',()=>{showAll=!showAll;renderFiles()});
 /* boot */
 {const D=(window.BENCH_DATA||[]).slice().sort((x,y)=>y.desde.localeCompare(x.desde));benches=D;mergePosts();
  $('dot').classList.remove('off');$('liveTxt').textContent='Actualizado '+(window.BENCH_UPDATED||'');
  if(!benches.length){$('bars').innerHTML='<div class="empty">Todavía no hay benchs.</div>'}
  else{let want;try{want=localStorage.getItem('benchSel')}catch(e){}if(!want||!benches.some(b=>b.id===want))want=benches[0].id;pick(want);renderHist();renderFiles();
-  const L=benches[0];
-  $('queue').innerHTML=benches.slice(0,4).map(b=>`<div class="q"><span>${esc(rng(b.desde,b.hasta))}</span><span class="chip ok">${esc(b.total??'')} posts</span></div>`).join('');}}
+  }}
 }
 </script>
 </body>
