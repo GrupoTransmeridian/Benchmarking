@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bench RRSS GT</title>
+<meta name="claude:search" content="Herramienta interna de Grupo Transmeridian para el benchmark semanal de redes sociales de la competencia. Permite anotar las fechas de un nuevo bench, ver el historial por semana, los posts registrados con sus enlaces, seguidores, frecuencia y crecimiento, y descargar el Excel de cada semana. Fondo blanco con degradados suaves en acero, amarillo y verde, tarjetas redondeadas y movimiento sutil, como las demás herramientas internas del grupo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,400;112,500&display=swap">
+<style>
+@font-face{font-family:"PP Formula Extended";src:local("PP Formula Extended Regular"),local("PPFormula-ExtendedRegular");font-weight:400}
+@font-face{font-family:"PP Formula Extended";src:local("PP Formula Extended Medium"),local("PPFormula-ExtendedMedium");font-weight:500}
+@font-face{font-family:"PP Formula Extended";src:local("PP Formula Extended Bold"),local("PPFormula-ExtendedBold");font-weight:700}
+:root{color-scheme:light;--bg:#fff;--page:#f3f6fb;--soft:#f5f7fb;--soft-2:#eef2f9;--stage:#f3f5f9;--ink:#0a1f66;--muted:#5a6a97;--faint:#8b97bb;--cobalt:#003ad7;--acero:#b2d2e5;--line:#e3e8f2;--line-2:#d5dcec;--sun:#ffdf8c;--sun-hover:#ffd56b;--sun-ink:#0032b8;--accent:#b2d2e5;--ok:#17734a;--ok-bg:#e5f5ec;--warn:#8a5300;--warn-bg:#fdf2db;--err:#b42318;--err-bg:#fde8e5;--info:#1c3fa8;--info-bg:#eaf0ff;--r:14px;--r-lg:22px;--sh-1:0 1px 2px rgba(10,31,102,.06);--sh-2:0 1px 2px rgba(10,31,102,.05),0 10px 30px -12px rgba(10,31,102,.18);--sh-3:0 2px 4px rgba(10,31,102,.05),0 30px 60px -24px rgba(10,31,102,.30);--ease:cubic-bezier(.22,.8,.24,1);--ease-io:cubic-bezier(.65,0,.35,1);--ff:"PP Formula Extended","GT Formula UI","Archivo",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;font-synthesis:none;scroll-padding-top:120px}
+body{font-stretch:112%;margin:0;background:var(--page);color:var(--ink);font:400 14.5px/1.55 var(--ff);letter-spacing:.005em;-webkit-font-smoothing:antialiased;overflow-x:clip;position:relative;isolation:isolate}
+body::before{content:"";position:absolute;z-index:-2;left:0;right:0;top:0;height:clamp(560px,62vh,720px);pointer-events:none;background:radial-gradient(42% 60% at 12% 18%,rgba(178,210,229,.95),transparent 70%),radial-gradient(34% 52% at 58% 6%,rgba(255,223,140,.55),transparent 70%),radial-gradient(30% 46% at 88% 30%,color-mix(in srgb,var(--accent) 55%,transparent),transparent 72%),radial-gradient(36% 50% at 40% 62%,rgba(190,219,132,.35),transparent 72%),linear-gradient(180deg,#e7effa 0%,#eef3fb 60%,var(--page) 100%);-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+body::after{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:clamp(560px,62vh,720px);pointer-events:none;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 640' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23003ad7' stroke-width='1.2'%3E%3Cpath d='M-20 470 C 300 380, 520 560, 820 430 S 1260 300, 1460 380' opacity='.35'/%3E%3Cpath d='M-20 520 C 340 430, 560 610, 860 480 S 1280 350, 1460 430' opacity='.22'/%3E%3Cpath d='M-20 420 C 260 330, 480 500, 780 380 S 1240 250, 1460 330' stroke-dasharray='3 7' opacity='.35'/%3E%3C/g%3E%3C/svg%3E") center top/100% 100% no-repeat;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent);animation:drift 18s var(--ease-io) infinite alternate}
+@keyframes drift{0%{transform:translateX(-1.5%)}100%{transform:translateX(1.5%)}}
+@keyframes rise{0%{opacity:0;transform:translateY(14px);filter:blur(6px)}100%{opacity:1;transform:none;filter:none}}
+@keyframes ping{0%{transform:scale(.6);opacity:.7}80%,100%{transform:scale(1.6);opacity:0}}
+.reveal{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{font-weight:400;margin:0}
+:focus-visible{outline:3px solid rgba(0,58,215,.45);outline-offset:3px}
+.btn{appearance:none;min-height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--cobalt);font-size:13.5px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .25s,border-color .25s}
+.btn:hover:not(:disabled){border-color:var(--acero);background:var(--soft);transform:translateY(-1px)}
+.btn:active:not(:disabled){transform:scale(.98)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.pri{background:var(--sun);border-color:var(--sun);color:var(--sun-ink);box-shadow:rgba(170,120,0,.55) 0 8px 20px -10px}
+.btn.pri:hover:not(:disabled){background:var(--sun-hover);border-color:var(--sun-hover);transform:translateY(-2px);box-shadow:rgba(170,120,0,.6) 0 14px 26px -12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:11px;line-height:1;padding:6px 9px;border-radius:999px;white-space:nowrap;flex:0 0 auto}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentcolor}
+.chip.ok{color:var(--ok);background:var(--ok-bg)}.chip.info{color:var(--info);background:var(--info-bg)}.chip.warn{color:var(--warn);background:var(--warn-bg)}.chip.error{color:var(--err);background:var(--err-bg)}.chip.dup{color:var(--muted);background:var(--soft-2)}
+.lab{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 7px}
+input,select{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;min-height:46px;max-width:100%;transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus{border-color:var(--cobalt);outline:none;box-shadow:0 0 0 4px rgba(0,58,215,.12)}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;box-shadow:var(--sh-1);transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .4s}
+.card::after,.lift::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:0;background:linear-gradient(135deg,var(--cobalt),var(--c,var(--acero)));-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);transition:opacity .5s var(--ease)}
+.lift{position:relative;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.lift:hover{transform:translateY(-4px);box-shadow:var(--sh-3)}.lift:hover::after{opacity:1}
+.scroll{overflow-x:auto}
+a{color:var(--cobalt)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:12.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-size:11px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.topbar.scrolled{border-bottom-color:var(--line);box-shadow:rgba(10,31,102,.35) 0 6px 24px -18px}
+.topbar .wrap{display:flex;align-items:center;gap:14px;min-height:68px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;line-height:0}.brand img{height:30px;width:auto;display:block}
+.app{font-size:14px;color:var(--muted);padding-left:14px;border-left:1px solid var(--line)}
+.topbar nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+.topbar nav a{color:var(--muted);text-decoration:none;font-size:13px;padding:9px 13px;border-radius:999px;transition:background .3s var(--ease),color .3s}
+.topbar nav a:hover{background:var(--soft);color:var(--cobalt)}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.live i{width:8px;height:8px;border-radius:50%;background:#2fbf71;position:relative}
+.live i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #2fbf71;opacity:0;animation:ping 2.4s var(--ease) infinite}
+.live i.off{background:#d0a24c}.live i.off::after{display:none}
+@media(max-width:820px){.app,.live{display:none}.topbar nav{margin-left:0;width:100%;padding-bottom:8px}}
+</style>
+<div class="topbar" id="topbar"><div class="wrap">
+  <a class="brand" href="#inicio"><img src="assets/logo-gt.png" alt="Grupo Transmeridian"></a>
+  <span class="app">Benchmark de redes</span>
+  <nav aria-label="Secciones"><a href="#inicio">Semana</a><a href="#historial">Historial</a><a href="#publicaciones">Posts</a><a href="#excels">Excel</a></nav>
+  <span class="live"><i class="off" id="dot"></i><span id="liveTxt">Conectando…</span></span>
+</div></div>
+
+<style>
+header.hero{padding:clamp(36px,6vw,64px) 0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt);background:var(--soft);border:1px solid var(--line);padding:7px 12px 7px 10px;border-radius:999px;margin-bottom:18px}
+.eyebrow .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line-2)}
+h1.t{line-height:1.04;font-size:clamp(34px,5.2vw,58px);letter-spacing:-.01em;color:var(--cobalt);margin-bottom:14px;text-wrap:balance}
+.lead{margin:0;color:var(--muted);max-width:62ch;font-size:15px;line-height:1.7}
+.lead b{color:var(--cobalt);font-weight:400}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start;margin-top:30px}
+@media(max-width:960px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
+.kpi{background:#fff;border:1px solid rgba(0,58,215,.08);border-radius:var(--r-lg);overflow:hidden;box-shadow:rgba(10,31,102,.05) 0 1px 2px,rgba(10,31,102,.3) 0 18px 40px -26px;--c:var(--acero)}
+.kpi .hd{position:relative;min-height:128px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;overflow:hidden;background:linear-gradient(150deg,#f7f9fd 0%,#eef3fb 45%,color-mix(in srgb,var(--c) 55%,#eef3fb) 100%)}
+.kpi .hd::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,58,215,.1) 1px,transparent 1.2px);background-size:16px 16px;-webkit-mask-image:linear-gradient(160deg,#000,transparent 70%);mask-image:linear-gradient(160deg,#000,transparent 70%)}
+.kpi .hd::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 80%,transparent),transparent 70%);transition:transform .8s var(--ease)}
+.kpi:hover .hd::after{transform:scale(1.25)}
+.kpi small{position:relative;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.kpi b{position:relative;font-weight:400;font-size:clamp(30px,3.6vw,42px);line-height:1.05;color:var(--cobalt)}
+.kpi .ft{padding:12px 18px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.form h2{font-size:21px;color:var(--cobalt);margin-bottom:6px}
+.note{font-size:13px;color:var(--muted)}
+.dates{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:16px 0 12px}
+.dates label{display:flex;flex-direction:column}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chips button{appearance:none;background:var(--soft);border:1px solid var(--line);color:var(--ink);font-size:12px;padding:8px 13px;border-radius:999px;cursor:pointer;transition:border-color .25s,color .25s,background .25s,transform .25s var(--ease)}
+.chips button:hover{border-color:var(--acero);color:var(--cobalt);background:#fff;transform:translateY(-1px)}
+.go{position:relative;overflow:hidden;width:100%;font-size:14px;letter-spacing:.03em}
+.go .sh{position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.6) 50%,transparent 70%);transform:translateX(-100%)}
+.go.busy .sh{animation:shine 1.4s infinite}
+@keyframes shine{to{transform:translateX(100%)}}
+.queue{display:flex;flex-direction:column;margin-top:12px}
+.q{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.q:last-child{border-bottom:0}
+</style>
+<header class="hero" id="inicio">
+ <div class="wrap">
+  <span class="eyebrow reveal" style="--d:0s"><span class="dot"></span>Herramienta interna</span>
+  <h1 class="t reveal" style="--d:.07s" id="hTitle">Benchmark de redes</h1>
+  <p class="lead reveal" style="--d:.14s" id="hLead">Historial de cada bench, con los posts registrados, seguidores y frecuencia de las 16 empresas.</p>
+  <div class="hgrid">
+   <div class="kpis reveal" style="--d:.21s" id="kpis"></div>
+   <div class="card form reveal" style="--d:.28s" id="infoCard">
+    <h2>Último bench</h2>
+    <p class="note" style="margin:0" id="infoTxt">Cargando…</p>
+    <div class="queue" id="queue"></div>
+    <a class="btn pri go" id="infoDl" href="#" download hidden style="margin-top:14px"><span class="sh"></span><span>Descargar Excel</span></a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.hist{position:sticky;top:68px;z-index:10;background:rgba(243,246,251,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-block:1px solid var(--line)}
+.hist .wrap{display:flex;gap:12px;align-items:center;padding-block:10px}
+.hist .lab{margin:0;flex:none}
+.tabs{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px}
+.tab{flex:none;scroll-snap-align:start;appearance:none;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:12.5px;padding:9px 15px;border-radius:999px;cursor:pointer;transition:background .3s var(--ease),color .3s,border-color .3s}
+.tab:hover{border-color:var(--acero);color:var(--cobalt)}
+.tab[aria-selected=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.dl{margin-left:auto;flex:none;min-height:42px}
+@media(max-width:820px){.hist{top:0;position:static}}
+</style>
+<nav class="hist" aria-label="Historial de benchs">
+ <div class="wrap"><span class="lab">Bench</span><div class="tabs" id="tabs" role="tablist"></div><button class="btn dl" id="dl" hidden>Descargar Excel</button></div>
+</nav>
+
+<style>
+main section{padding:42px 0 8px}
+.sh2{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.sh2 h2{font-size:clamp(20px,2.4vw,26px);color:var(--cobalt)}
+.sh2 p{margin:6px 0 0;color:var(--muted);max-width:72ch;font-size:14px}
+.leg{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;box-shadow:var(--sh-2)}
+.bars{display:flex;flex-direction:column;gap:11px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 46px;gap:14px;align-items:center;font-size:13px}
+@media(max-width:600px){.bar{grid-template-columns:96px minmax(0,1fr) 34px;font-size:11.5px}}
+.bar .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.track{display:flex;height:10px;border-radius:9px;background:var(--soft-2);overflow:hidden;gap:2px}
+.seg{height:100%;width:0;border-radius:9px;transition:width 1.1s var(--ease)}
+.bar b{text-align:right;font-weight:400;color:var(--cobalt);font-size:15px}
+.prev{font-size:11px;color:var(--faint)}
+.empty{padding:28px;border:1px dashed var(--line-2);border-radius:var(--r-lg);color:var(--muted);text-align:center;background:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:6px 16px;box-shadow:var(--sh-2)}
+th{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:400;color:var(--muted);text-align:left;padding:14px 9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr{transition:background .25s}tbody tr:hover{background:var(--soft)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.co{display:flex;align-items:center;gap:9px}
+.co i{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line-2)}
+.pos{color:var(--ok)}.neg{color:var(--err)}td .chip{font-variant-numeric:tabular-nums}.na{color:var(--faint)}
+.fil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.fil input{flex:1 1 220px}
+.star{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;line-height:1;padding:5px 8px;border-radius:999px;color:var(--warn);background:var(--warn-bg);margin-left:8px;vertical-align:1px}
+.tops{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px}
+.tcard{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(0,58,215,.08);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:inherit;box-shadow:rgba(10,31,102,.05) 0 1px 2px,rgba(10,31,102,.3) 0 18px 40px -26px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.tcard .meta{position:relative;padding:18px 18px 14px;min-height:96px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;overflow:hidden;background:linear-gradient(150deg,#f7f9fd 0%,#eef3fb 45%,color-mix(in srgb,var(--c,var(--acero)) 45%,#eef3fb) 100%);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tcard .meta::after{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c,var(--acero)) 80%,transparent),transparent 70%);transition:transform .8s var(--ease)}
+.tcard .meta>*{position:relative}
+.tcard h3{padding:14px 18px 0;font-size:15.5px;line-height:1.35;color:var(--cobalt)}
+.tcard .ix{display:flex;gap:6px;flex-wrap:wrap;font-size:11.5px;color:var(--ink);padding:12px 18px 18px;margin-top:auto}
+.tcard .ix span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+.tcard::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:0;background:linear-gradient(135deg,var(--cobalt),var(--c,var(--acero)));-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);transition:opacity .5s var(--ease)}
+.tcard:hover{transform:translateY(-4px);box-shadow:var(--sh-3)}.tcard:hover::after{opacity:1}.tcard:hover .meta::after{transform:scale(1.25)}
+</style>
+<main>
+<section>
+ <div class="wrap">
+  <div class="sh2"><div><h2 id="barsTitle">Publicaciones por empresa</h2><p id="barsSub">Posts registrados en el período, por red social.</p></div>
+   <div class="leg"><span><i style="background:#003ad7"></i>LinkedIn</span><span><i style="background:#7fb3d5"></i>Facebook</span><span><i style="background:#f5c542"></i>Instagram</span></div></div>
+  <div class="panel"><div class="bars" id="bars"><div class="empty">Cargando historial…</div></div></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sh2"><div><h2>Seguidores y frecuencia</h2><p id="folSub">Seguidores al cierre del bench y cuánto subieron o bajaron frente al bench anterior.</p></div>
+   <div class="seg2" role="group" aria-label="Red social de seguidores"><button type="button" data-fn="" aria-pressed="true">Todas</button><button type="button" data-fn="LINKEDIN" aria-pressed="false">LinkedIn</button><button type="button" data-fn="FACEBOOK" aria-pressed="false">Facebook</button><button type="button" data-fn="INSTAGRAM" aria-pressed="false">Instagram</button></div></div>
+  <div class="scroll tbl"><table class="stack" id="folT"><thead><tr><th>Empresa</th><th>Red</th><th class="n">Posts</th><th class="n">Posts bench anterior</th><th class="n">Seguidores</th><th class="n">Variación</th><th class="n">%</th></tr></thead><tbody></tbody></table></div>
+  <p class="note" id="folNote" style="margin:10px 4px 0"></p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sh2"><div><h2>Publicaciones destacadas</h2><p>Las de más interacciones (reacciones, comentarios y compartidos) y las marcadas como referencia para GT.</p></div></div>
+  <div class="tops" id="tops"></div>
+ </div>
+</section>
+
+<section id="publicaciones">
+ <div class="wrap">
+  <div class="sh2"><div><h2>Todas las publicaciones</h2><p id="allSub">Cada post registrado, con su enlace.</p></div></div>
+  <div class="fil">
+   <input id="q" type="search" placeholder="Buscar por título" aria-label="Buscar por título">
+   <select id="fE" aria-label="Empresa"><option value="">Todas las empresas</option></select>
+   <select id="fR" aria-label="Red social"><option value="">Todas las redes</option><option>LINKEDIN</option><option>FACEBOOK</option><option>INSTAGRAM</option></select>
+   <select id="fF" aria-label="Formato"><option value="">Todos los formatos</option></select>
+  </div>
+  <div class="scroll tbl"><table class="stack" id="postT"><thead><tr><th>Fecha</th><th>Empresa</th><th>Red</th><th>Publicación</th><th>Formato</th><th class="n">Interacciones</th></tr></thead><tbody></tbody></table></div>
+ </div>
+</section>
+
+<style>
+.seg2{display:inline-flex;gap:3px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.seg2 button{appearance:none;border:0;background:transparent;color:var(--muted);font-size:12.5px;padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .3s var(--ease),color .3s}
+.seg2 button:hover{color:var(--cobalt)}
+.seg2 button[aria-pressed=true]{background:var(--cobalt);color:#fff}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.spark{display:block;margin-left:auto}
+td.hot{color:var(--cobalt)}
+.files{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.file{position:relative;display:grid;background:#fff;border:1px solid rgba(0,58,215,.08);border-radius:var(--r-lg);overflow:hidden;box-shadow:rgba(10,31,102,.05) 0 1px 2px,rgba(10,31,102,.3) 0 18px 40px -26px;transition:transform .5s var(--ease),box-shadow .5s var(--ease);--c:#bedb84}
+.file .hd{position:relative;min-height:120px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;overflow:hidden;background:linear-gradient(150deg,#f7f9fd 0%,#eef3fb 45%,color-mix(in srgb,var(--c) 55%,#eef3fb) 100%)}
+.file .hd::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,58,215,.1) 1px,transparent 1.2px);background-size:16px 16px;-webkit-mask-image:linear-gradient(160deg,#000,transparent 70%);mask-image:linear-gradient(160deg,#000,transparent 70%)}
+.file .hd::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 80%,transparent),transparent 70%);transition:transform .8s var(--ease)}
+.file small{position:relative;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.file b{position:relative;font-weight:400;font-size:19px;line-height:1.15;color:var(--cobalt)}
+.file .ft{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 16px 20px;font-size:12.5px;color:var(--muted)}
+.file .ft .btn{min-height:42px;border-radius:999px;background:var(--soft);border-color:transparent}
+.file::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:0;background:linear-gradient(135deg,var(--cobalt),var(--c));-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);transition:opacity .5s var(--ease)}
+.file:hover{transform:translateY(-4px);box-shadow:var(--sh-3)}.file:hover::after{opacity:1}.file:hover .hd::after{transform:scale(1.25)}
+.file:hover .ft .btn{background:var(--sun);color:var(--sun-ink)}
+</style>
+<section id="historial">
+ <div class="wrap">
+  <div class="sh2"><div><h2>Historial semana a semana</h2><p id="histSub">Seguidores y frecuencia de publicación de cada cuenta en todos los benchs guardados.</p></div>
+   <div class="ctl"><div class="seg2" role="group" aria-label="Qué ver"><button type="button" data-v="seg" aria-pressed="true">Seguidores</button><button type="button" data-v="pub" aria-pressed="false">Publicaciones</button></div>
+   <div class="seg2" role="group" aria-label="Red social"><button type="button" data-n="LINKEDIN" aria-pressed="true">LinkedIn</button><button type="button" data-n="FACEBOOK" aria-pressed="false">Facebook</button><button type="button" data-n="INSTAGRAM" aria-pressed="false">Instagram</button></div></div></div>
+  <div class="scroll tbl"><table id="histT"><thead></thead><tbody></tbody></table></div>
+ </div>
+</section>
+
+<section id="excels">
+ <div class="wrap">
+  <div class="sh2"><div><h2>Archivo de Excel</h2><p>El bench de cada semana en el formato de trabajo: hoja de la semana con el post destacado por día, detalle de todos los posts y resumen.</p></div></div>
+  <div class="files" id="files"></div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{position:relative;margin-top:48px}
+footer::before{content:"";display:block;height:4px;max-width:1240px;margin:0 auto;border-radius:4px;background:linear-gradient(90deg,#003ad7 0 25%,#b2d2e5 25% 50%,#ffdf8c 50% 75%,#bedb84 75% 100%);opacity:.9;width:calc(100% - (2 * clamp(18px,4vw,40px)))}
+footer .wrap{padding-block:20px 40px;color:var(--faint);font-size:13px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+footer img{height:20px;width:auto;opacity:.8}
+footer p{margin:0;max-width:80ch}
+</style>
+<footer><div class="wrap">
+ <p>Benchmark semanal de redes de la competencia · Grupo Transmeridian. Los datos se recopilan con Claude y se actualizan en cada bench.</p>
+ <img src="assets/logo-gt.png" alt="">
+</div></footer>
+
+<script src="data.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NET={LINKEDIN:'#003ad7',FACEBOOK:'#7fb3d5',INSTAGRAM:'#f5c542'};
+const NETS=['LINKEDIN','FACEBOOK','INSTAGRAM'];
+const NETL={LINKEDIN:'LinkedIn',FACEBOOK:'Facebook',INSTAGRAM:'Instagram'};
+const CO=[['RANSA','00993F'],['DHL','FFCC00'],['FEDEX','FF7A09'],['DP WORLD','413E97'],['TRAMARSA','132680'],['DINET','57AE2B'],['FARGO','0967B1'],['MAERSK','41B0D4'],['TIBA','DA291C'],['OMNI LOGISTICS','C52030'],['TLI GROUP','00B050'],['NEW TRANSPORT','0053A0'],['FORBIS LOGISTICS','0053A0'],['SHARF','C52030'],['COSMOS','0053A0'],['ADUALINK','00B050']];
+const COL=Object.fromEntries(CO);const ORD=Object.fromEntries(CO.map((c,i)=>[c[0],i]));
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','set','oct','nov','dic'];
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fd=s=>{const d=pd(s);return d.getDate()+' '+MES[d.getMonth()]};
+const rng=(a,b)=>{const A=pd(a),B=pd(b);return A.getMonth()===B.getMonth()?A.getDate()+'–'+B.getDate()+' '+MES[B.getMonth()]:fd(a)+' – '+fd(b)};
+const nf=n=>n==null?'—':Number(n).toLocaleString('es-PE');
+const short=n=>n==null?'—':n>=1e6?(n/1e6).toLocaleString('es-PE',{maximumFractionDigits:1})+' M':n>=1e4?Math.round(n/1e3)+' mil':nf(n);
+const ix=p=>(p.rx??0)+(p.cm??0)+(p.sh??0);
+const hasIx=p=>p.rx!=null||p.cm!=null||p.sh!=null;
+
+let fn='';let db=null,benches=[],sel=null,posts=[],prevPosts=[],allPosts=[],requests=[],hv='seg',hn='LINKEDIN';
+let colPosts=[];function mergePosts(){allPosts=colPosts.concat(benches.flatMap(b=>(b.posts||[]).map(p=>({...p,bench:b.id}))))}
+function cmap(b,list){const m=counts(list);if(b&&(b.cuentas||[]).some(a=>a.n!=null))for(const a of b.cuentas)if(a.n!=null)m[a.e+'|'+a.r]=Math.max(a.n,m[a.e+'|'+a.r]||0);return m}
+function splitPosts(){if(!sel)return;const i=benches.indexOf(sel);const prev=benches[i+1];posts=allPosts.filter(p=>p.bench===sel.id);prevPosts=prev?allPosts.filter(p=>p.bench===prev.id):[]}
+
+/* tabs */
+function renderTabs(){const t=$('tabs');
+ if(!benches.length){t.innerHTML='';return}
+ t.innerHTML=benches.slice().reverse().map(b=>`<button class="tab" role="tab" data-id="${esc(b.id)}" aria-selected="${b.id===sel?.id}">${esc(rng(b.desde,b.hasta))}</button>`).join('');
+ t.querySelectorAll('.tab').forEach(x=>x.addEventListener('click',()=>pick(x.dataset.id)));
+ requestAnimationFrame(()=>{const on=t.querySelector('[aria-selected=true]');if(on)t.scrollTo({left:on.offsetLeft-t.offsetLeft-40,behavior:'smooth'})});
+ $('dl').hidden=false}
+
+function pick(id){const b=benches.find(x=>x.id===id);if(!b)return;sel=b;try{localStorage.setItem('benchSel',id)}catch(e){}
+ renderTabs();const i=benches.indexOf(b);const prev=benches[i+1]||null;
+ splitPosts();
+ renderAll()}
+
+function counts(list){const m={};for(const p of list){const k=p.e+'|'+p.r;m[k]=(m[k]||0)+1}return m}
+
+function count(el,to){const from=Number(el.dataset.v||0);el.dataset.v=to;const t0=performance.now();const D=700;
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=nf(to);return}
+ const f=t=>{const k=Math.min(1,(t-t0)/D);el.textContent=nf(Math.round(from+(to-from)*(1-(1-k)**3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+function renderAll(){if(!sel)return;const b=sel;const i=benches.indexOf(b);const prev=benches[i+1]||null;
+ const c=cmap(b,posts),pc=cmap(prev,prevPosts);
+ const tot=Object.values(c).reduce((x,y)=>x+y,0),ptot=Object.values(pc).reduce((x,y)=>x+y,0);
+ const byCo={},byNet0={};for(const [k,v] of Object.entries(c)){const [e,r]=k.split('|');byCo[e]=(byCo[e]||0)+v;byNet0[r]=(byNet0[r]||0)+v}
+ const top=Object.entries(byCo).sort((a,b)=>b[1]-a[1])[0];
+ const byNet=byNet0;
+ const topNet=Object.entries(byNet).sort((a,b)=>b[1]-a[1])[0];
+ $('hTitle').textContent=top?`${top[0][0]+top[0].slice(1).toLowerCase().replace(/ (\w)/g,(m,x)=>' '+x.toUpperCase())} lidera el bench del ${rng(b.desde,b.hasta)}`:`Bench del ${rng(b.desde,b.hasta)}`;
+ $('hLead').textContent=`${tot} publicaciones de 16 empresas en LinkedIn, Facebook e Instagram.`+(b.nota?' '+b.nota:'');
+ const delta=prev&&ptot?Math.round((tot-ptot)/ptot*100):null;
+ $('kpis').innerHTML=`<div class="kpi lift" style="--c:#b2d2e5"><div class="hd"><small>Posts en total</small><b data-k="tot">0</b></div><div class="ft">${delta!=null?`<span class="chip ${delta>=0?'ok':'error'}">${delta>=0?'+':''}${delta}% vs. bench anterior</span>`:'Primer bench del historial'}</div></div>
+ <div class="kpi lift" style="--c:#ffdf8c"><div class="hd"><small>Más activa</small><b>${top?esc(top[1]):'—'}</b></div><div class="ft">posts de ${top?esc(top[0]):'—'}</div></div>
+ <div class="kpi lift" style="--c:#bedb84"><div class="hd"><small>Red principal</small><b>${topNet?esc(topNet[1]):'—'}</b></div><div class="ft">posts en ${topNet?esc(NETL[topNet[0]]||topNet[0]):'—'}</div></div>`;
+ count(document.querySelector('[data-k=tot]'),tot);
+
+ /* bars */
+ $('barsTitle').textContent=`Publicaciones por empresa · ${rng(b.desde,b.hasta)}`;
+ $('barsSub').textContent=prev?`Posts registrados por red social. En gris, el total del bench anterior (${rng(prev.desde,prev.hasta)}).`:'Posts registrados por red social.';
+ const max=Math.max(1,...CO.map(([e])=>NETS.reduce((s,r)=>s+(c[e+'|'+r]||0),0)));
+ const bars=$('bars');
+ if(!bars.querySelector('.bar')){bars.innerHTML=CO.map(([e])=>`<div class="bar" data-e="${esc(e)}"><span class="nm">${esc(e)}</span><div class="track">${NETS.map(r=>`<span class="seg" data-r="${r}" style="background:${NET[r]}"></span>`).join('')}</div><b></b></div>`).join('')}
+ requestAnimationFrame(()=>{for(const row of bars.querySelectorAll('.bar')){const e=row.dataset.e;let s=0;
+  row.querySelectorAll('.seg').forEach(sg=>{const n=c[e+'|'+sg.dataset.r]||0;s+=n;sg.style.width=(n/max*100)+'%';sg.title=NETL[sg.dataset.r]+': '+n});
+  const pt=NETS.reduce((a,r)=>a+(pc[r?e+'|'+r:'']||0),0);
+  row.querySelector('b').innerHTML=`${s}${prev?`<br><span class="prev">${pt}</span>`:''}`}});
+
+ /* followers */
+ const F={};for(const a of (b.cuentas||[]))F[a.e+'|'+a.r]=a;const PF={};for(const a of (prev?.cuentas||[]))PF[a.e+'|'+a.r]=a;
+ const rows=(b.cuentas||[]).filter(a=>!fn||a.r===fn).slice().sort((x,y)=>ORD[x.e]-ORD[y.e]||NETS.indexOf(x.r)-NETS.indexOf(y.r));
+ let approx=false;
+ $('folT').tBodies[0].innerHTML=rows.map(a=>{const k=a.e+'|'+a.r,p=PF[k];let dv='<span class="na">—</span>',pv='<span class="na">—</span>';
+  if(p&&a.seg!=null&&p.seg!=null){const d=a.seg-p.seg,v=p.seg?d/p.seg*100:0,ex=a.exacto&&p.exacto,cls=d>0?'pos':d<0?'neg':'na',ar=d>0?'▲':d<0?'▼':'•',ap=ex?'':'≈ ';if(!ex)approx=true;
+   dv=`<span class="${cls}">${ap}${ar} ${d>0?'+':d<0?'−':''}${nf(Math.abs(d))}</span>`;pv=`<span class="chip ${d>0?'ok':d<0?'error':'dup'}">${ap}${d>0?'+':d<0?'−':''}${Math.abs(v).toFixed(2)}%</span>`}
+  return `<tr><td><span class="co"><i style="background:#${esc(COL[a.e]||'999')}"></i>${esc(a.e)}</span></td><td>${esc(NETL[a.r]||a.r)}</td><td class="n">${c[k]||0}</td><td class="n">${prev?(pc[k]||0):'—'}</td><td class="n">${a.exacto?nf(a.seg):short(a.seg)}</td><td class="n">${dv}</td><td class="n">${pv}</td></tr>`}).join('')||'<tr><td colspan="7" class="na">Sin datos de seguidores.</td></tr>';
+ $('folNote').textContent=!prev?'Es el primer bench del historial: la variación aparece desde el siguiente.':approx?'≈ La variación es aproximada cuando la plataforma muestra la cifra redondeada (LinkedIn y Facebook revisados desde Chrome). En Instagram es exacta.':'';
+ $('folSub').textContent=prev?`Seguidores al ${fd(b.hasta)} y cuánto subieron o bajaron frente al bench del ${rng(prev.desde,prev.hasta)}.`:'Seguidores al cierre del bench.';
+
+ /* tops */
+ const withIx=posts.filter(hasIx).sort((x,y)=>ix(y)-ix(x)).slice(0,6);
+ const dest=posts.filter(p=>p.dest&&!withIx.includes(p));
+ const T=[...withIx,...dest].slice(0,9);
+ $('tops').innerHTML=T.length?T.map((p,j)=>`<a class="tcard reveal" style="--d:${j*.06}s;--c:#${esc(COL[p.e]||'b2d2e5')}" href="${/^https:\/\//.test(p.url)?esc(p.url):'#'}" target="_blank" rel="noopener"><div class="meta"><span>${esc(NETL[p.r]||p.r)} · ${esc(fd(p.f))}</span><span class="co" style="text-transform:none;letter-spacing:0;font-size:13px;color:var(--ink)"><i style="background:#${esc(COL[p.e]||'999')}"></i>${esc(p.e)}</span></div><h3>${esc(p.t)}${p.dest?'<span class="star">Referencia GT</span>':''}</h3><div class="ix">${hasIx(p)?(p.cm==null&&p.sh==null?`<span>${nf(p.rx)} interacciones</span>`:`<span>${nf(p.rx??0)} reacciones</span><span>${nf(p.cm??0)} comentarios</span><span>${nf(p.sh??0)} compartidos</span>`):`<span>${esc(p.fmt||'Post')}</span>`}</div></a>`).join(''):'<div class="empty">Aún no hay posts en este bench.</div>';
+
+ /* filters */
+ const fE=$('fE'),fF=$('fF');const ev=fE.value,fv=fF.value;
+ fE.innerHTML='<option value="">Todas las empresas</option>'+CO.map(([e])=>`<option ${e===ev?'selected':''}>${esc(e)}</option>`).join('');
+ const fmts=[...new Set(posts.map(p=>p.fmt).filter(Boolean))].sort();
+ fF.innerHTML='<option value="">Todos los formatos</option>'+fmts.map(f=>`<option ${f===fv?'selected':''}>${esc(f)}</option>`).join('');
+ renderPosts()}
+
+function renderPosts(){const q=$('q').value.trim().toLowerCase(),e=$('fE').value,r=$('fR').value,f=$('fF').value;
+ const L=posts.filter(p=>(!q||(p.t||'').toLowerCase().includes(q))&&(!e||p.e===e)&&(!r||p.r===r)&&(!f||p.fmt===f)).sort((x,y)=>(y.f||'').localeCompare(x.f||'')||ORD[x.e]-ORD[y.e]);
+ $('allSub').textContent=`${L.length} de ${posts.length} posts.`;
+ $('postT').tBodies[0].innerHTML=L.map(p=>`<tr><td>${esc(fd(p.f))}</td><td><span class="co"><i style="background:#${esc(COL[p.e]||'999')}"></i>${esc(p.e)}</span></td><td>${esc(NETL[p.r]||p.r)}</td><td>${/^https:\/\//.test(p.url)?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`:esc(p.t)}${p.dest?'<span class="star">Ref.</span>':''}</td><td>${esc(p.fmt||'')}</td><td class="n">${hasIx(p)?nf(ix(p)):'—'}</td></tr>`).join('')||'<tr><td colspan="6" class="na">No hay posts con esos filtros.</td></tr>'}
+['q','fE','fR','fF'].forEach(id=>$(id).addEventListener('input',renderPosts));
+
+
+document.querySelectorAll('[data-fn]').forEach(b=>b.addEventListener('click',()=>{fn=b.dataset.fn;document.querySelectorAll('[data-fn]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderAll()}));
+/* historial */
+const days=b=>Math.round((pd(b.hasta)-pd(b.desde))/864e5)+1;
+function spark(v){const pts=v.map((x,i)=>[i,x]).filter(p=>p[1]!=null);if(pts.length<2)return '';const W=90,H=26,mn=Math.min(...pts.map(p=>p[1])),mx=Math.max(...pts.map(p=>p[1])),n=v.length-1||1;
+ const xy=pts.map(([i,x])=>[(i/n)*(W-4)+2,mx===mn?H/2:H-3-((x-mn)/(mx-mn))*(H-6)]);return `<svg class="spark" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${xy.map(p=>p.map(z=>z.toFixed(1)).join(',')).join(' ')}"/><circle cx="${xy.at(-1)[0].toFixed(1)}" cy="${xy.at(-1)[1].toFixed(1)}" r="3" fill="var(--accent)"/></svg>`}
+function renderHist(){const T=$('histT');if(!T)return;const B=benches.slice().reverse();
+ if(!B.length){T.tHead.innerHTML='';T.tBodies[0].innerHTML='<tr><td class="na">Sin benchs guardados.</td></tr>';return}
+ const accs=CO.map(c=>c[0]).filter(e=>B.some(b=>(b.cuentas||[]).some(a=>a.e===e&&a.r===hn)));
+ const head=`<tr><th>Empresa</th>${B.map(b=>`<th class="n">${esc(rng(b.desde,b.hasta))}${hv==='pub'?`<br><span class="prev">${days(b)} días</span>`:''}</th>`).join('')}<th class="n">${hv==='seg'?'Tendencia':'Promedio por semana'}</th>${hv==='seg'?'<th class="n">Cambio</th>':''}</tr>`;
+ T.tHead.innerHTML=head;
+ T.tBodies[0].innerHTML=accs.map(e=>{
+  if(hv==='seg'){const v=B.map(b=>((b.cuentas||[]).find(a=>a.e===e&&a.r===hn)||{}));const nums=v.map(a=>a.seg??null);
+   const first=v.find(a=>a.seg!=null),last=[...v].reverse().find(a=>a.seg!=null);let ch='<span class="na">—</span>';
+   if(first&&last&&first!==last){if(first.exacto&&last.exacto){const p=(last.seg-first.seg)/first.seg*100;ch=`<span class="${p>=0?'pos':'neg'}">${p>=0?'+':''}${p.toFixed(2)}%</span>`}else ch='<span class="na">redondeado</span>'}
+   return `<tr><td><span class="co"><i style="background:#${esc(COL[e])}"></i>${esc(e)}</span></td>${v.map(a=>`<td class="n">${a.seg==null?'—':a.exacto?nf(a.seg):short(a.seg)}</td>`).join('')}<td class="n">${spark(nums)}</td><td class="n">${ch}</td></tr>`}
+  const ns=B.map(b=>cmap(b,allPosts.filter(p=>p.bench===b.id))[e+'|'+hn]||0);const totD=B.reduce((s,b)=>s+days(b),0);const avg=ns.reduce((a,b)=>a+b,0)/totD*7;const mx=Math.max(...ns);
+  return `<tr><td><span class="co"><i style="background:#${esc(COL[e])}"></i>${esc(e)}</span></td>${ns.map(n=>`<td class="n ${n&&n===mx?'hot':''}">${n}</td>`).join('')}<td class="n"><b>${avg.toLocaleString('es-PE',{maximumFractionDigits:1})}</b></td></tr>`}).join('');
+ $('histSub').textContent=hv==='seg'?'Seguidores de cada cuenta al cierre de cada bench. El cambio porcentual solo se calcula con cifras exactas (Instagram y benchs hechos con Apify).':'Posts por bench. Como los benchs pueden cubrir distinta cantidad de días, el promedio se lleva a 7 días.'}
+document.querySelectorAll('[data-v]').forEach(b=>b.addEventListener('click',()=>{hv=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist()}));
+document.querySelectorAll('[data-n]').forEach(b=>b.addEventListener('click',()=>{hn=b.dataset.n;document.querySelectorAll('[data-n]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderHist()}));
+
+/* archivo */
+function renderFiles(){const F=benches.filter(b=>b.excel);$('files').innerHTML=F.length?F.map((b,j)=>`<div class="file reveal" style="--d:${j*.06}s;--c:${['#bedb84','#b2d2e5','#ffdf8c'][j%3]}"><div class="hd"><small>Bench semanal · Excel</small><b>${esc(b.excelNombre||b.excel.split('/').pop())}</b></div><div class="ft"><span>${esc(rng(b.desde,b.hasta))}${b.total!=null?' · '+esc(b.total)+' posts':''}</span><button class="btn" type="button" data-f="${esc(b.id)}">Descargar →</button></div></div>`).join(''):'<div class="empty">Aún no hay archivos.</div>';
+ $('files').querySelectorAll('[data-f]').forEach(x=>x.addEventListener('click',()=>getFile(benches.find(b=>b.id===x.dataset.f),x)))}
+function getFile(b,btn){if(!b?.excel)return;const a=document.createElement('a');a.href=b.excel;a.download=b.excel.split('/').pop();document.body.appendChild(a);a.click();a.remove();const t=btn.textContent;btn.textContent='Descargando ✓';setTimeout(()=>btn.textContent=t,1800)}
+
+/* excel */
+$('dl').addEventListener('click',()=>{if(sel?.excel)getFile(sel,$('dl'))});
+
+addEventListener('scroll',()=>$('topbar').classList.toggle('scrolled',scrollY>8),{passive:true});
+/* boot */
+{const D=(window.BENCH_DATA||[]).slice().sort((x,y)=>y.desde.localeCompare(x.desde));benches=D;mergePosts();
+ $('dot').classList.remove('off');$('liveTxt').textContent='Actualizado '+(window.BENCH_UPDATED||'');
+ if(!benches.length){$('bars').innerHTML='<div class="empty">Todavía no hay benchs.</div>'}
+ else{let want;try{want=localStorage.getItem('benchSel')}catch(e){}if(!want||!benches.some(b=>b.id===want))want=benches[0].id;pick(want);renderHist();renderFiles();
+  const L=benches[0];$('infoTxt').textContent=`Del ${rng(L.desde,L.hasta)}: ${L.total??''} posts de 16 empresas en LinkedIn, Facebook e Instagram.`;
+  $('queue').innerHTML=benches.slice(0,4).map(b=>`<div class="q"><span>${esc(rng(b.desde,b.hasta))}</span><span class="chip ok">${esc(b.total??'')} posts</span></div>`).join('');
+  if(L.excel){const x=$('infoDl');x.href=L.excel;x.download=L.excel.split('/').pop();x.hidden=false}}}
+}
+</script>
+</body>
+</html>

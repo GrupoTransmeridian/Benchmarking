@@ -1,0 +1,861 @@
+{
+ "desde": "2026-12-07",
+ "hasta": "2026-12-13",
+ "creado": "2026-12-23T16:50:00Z",
+ "fuente": "Apify + revisión",
+ "total": 126,
+ "nota": "En Facebook e Instagram la lista guarda solo el post destacado de cada día; los conteos son los de tu hoja.",
+ "cuentas": [
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "seg": 335455,
+   "exacto": true,
+   "n": 2
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "seg": 176827,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "seg": 3078378,
+   "exacto": true,
+   "n": 3
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "seg": 1758611,
+   "exacto": true,
+   "n": 3
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "seg": 299103,
+   "exacto": true,
+   "n": 4
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "seg": 2588603,
+   "exacto": true,
+   "n": 4
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "seg": 3371725,
+   "exacto": true,
+   "n": 4
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "seg": 388908,
+   "exacto": true,
+   "n": 4
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "seg": 2892330,
+   "exacto": true,
+   "n": 8
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "seg": 542708,
+   "exacto": true,
+   "n": 2
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "seg": 11661,
+   "exacto": true,
+   "n": 2
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "seg": 95310,
+   "exacto": true,
+   "n": 0
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "seg": 25393,
+   "exacto": true,
+   "n": 0
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "INSTAGRAM",
+   "seg": 2937,
+   "exacto": true,
+   "n": 0
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "seg": 67591,
+   "exacto": true,
+   "n": 3
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "seg": 27256,
+   "exacto": true,
+   "n": 0
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "seg": 19463,
+   "exacto": true,
+   "n": 0
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "seg": 2653284,
+   "exacto": true,
+   "n": 22
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "seg": 3207078,
+   "exacto": true,
+   "n": 35
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "seg": 568236,
+   "exacto": true,
+   "n": 4
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "seg": 127857,
+   "exacto": true,
+   "n": 8
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 37219,
+   "exacto": true,
+   "n": 2
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "seg": 13752,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "FACEBOOK",
+   "seg": 2252,
+   "exacto": true,
+   "n": 0
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "seg": 574,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "LINKEDIN"
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "FACEBOOK"
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "INSTAGRAM"
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 20672,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "seg": 8178,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "seg": 931,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "seg": 43822,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "seg": 35124,
+   "exacto": true,
+   "n": 4
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "seg": 26773,
+   "exacto": true,
+   "n": 3
+  },
+  {
+   "e": "COSMOS",
+   "r": "LINKEDIN",
+   "seg": 1158,
+   "exacto": true,
+   "n": 1
+  },
+  {
+   "e": "COSMOS",
+   "r": "FACEBOOK"
+  },
+  {
+   "e": "ADUALINK",
+   "r": "LINKEDIN",
+   "seg": 2114,
+   "exacto": true,
+   "n": 1
+  }
+ ],
+ "posts": [
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "Our 45-foot, high-cube, pallet-wide containers are designed…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/dp-world_45-foot-pallet-wide-container-activity-7535615385715421184-dMR8",
+   "rx": 224,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "We're strengthening trade connectivity between India and…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-globaltrade-oceantransport-activity-7535629498692661249-WpaU",
+   "rx": 678,
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "Una nave que llega tarde reprograma la cita de retiro, el…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_detr%C3%A1s-de-cada-env%C3%ADo-activity-7535704831001526272-ZNJV",
+   "rx": 12,
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "Elena is always delighted when she passes by the world’s…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/dhl_dhlgroup-teamdhl-photooftheday-activity-7535704909292199936-QOfl",
+   "rx": 350,
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "What does a day in the life of a FedEx Ground Support…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/fedex_teamfedex-activity-7535721873624522752-Ho9y",
+   "rx": 187,
+   "dest": false
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "We are pleased to announce the appointment of Joost Nijssen…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/omnilogistics-_omnilogistics-leadership-congratulations-activity-7535734864072048641-CWRG",
+   "rx": 149,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "Seguimos moviendo acciones que generan impacto.",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/tibagroup_internationalvolunteerday-movingexperiences-activity-7535783971222228992-2hSI",
+   "rx": 67,
+   "dest": false
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "Detrás de cada producto que llega a tus manos, hay mucho más…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/ransa_donde-t%C3%BA-ves-activity-7535831133511585792-SXql",
+   "rx": 23,
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-07",
+   "t": "¡Mayor control, productividad y eficiencia en tu almacén!",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/sandoval-s%2Ea%2E_beneficios-del-wmsd-activity-7535833036123271168-1a4C",
+   "rx": 16,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "A special pit stop at our global headquarters.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_smartlogisticstoatee-activity-7535931179456393216-1vTp",
+   "rx": 512,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "Our team in Türkiye coordinated the transport of 48…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_our-team-in-t%C3%BCrkiye-coordinated-the-transport-activity-7535976484738621440-oX5I",
+   "rx": 158,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "A proud moment for Maersk in the United Arab Emirates.",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-uae-emirateslabourmarketaward-activity-7535991151456243712-nBTb",
+   "rx": 486,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "Keep your e-commerce orders moving, duty-free or not.",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_plan-for-a-map-that-keeps-moving-activity-7536044473701699585-BJGX",
+   "rx": 31,
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "A rescued gorilla, 10,000 beer mugs, Ukrainian seeds, a…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/dhl_dhls-unusual-deliveries-2026-activity-7536067123521941504-0UDQ",
+   "rx": 314,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "What if waiting for certainty is actually the riskiest supply…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/michelleagrose_what-if-waiting-for-certainty-is-actually-activity-7536110331559960576-76WC",
+   "rx": 131,
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-12-08",
+   "t": "Santa’s got magic, but we’ve got the power move.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/fedex_teamfedex-peak-activity-7536138278006308864-5it9",
+   "rx": 193,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "E-commerce peak seasons are a major test of logistics…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_how-we-delivered-on-singles-day-hear-from-activity-7536347066218803200-Z6Lh",
+   "rx": 108,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "Innovation isn't just about finding solutions.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_re-imagine-supply-chains-and-streamline-future-activity-7536429451425865728-iKZN",
+   "rx": 111,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "As mudanças regulatórias não apenas transformam mercados.",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7536459652306300928-OhLl",
+   "rx": 21,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "Esto es . Esta fue la quinta edición.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/tibagroup_futura-v-foro-de-tiba-foro-de-log%C3%ADstica-activity-7536459786075303938-qzON",
+   "rx": 62,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "Regulatory change doesn't just reshape markets.",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7536489853363019776-ufi3",
+   "rx": 30,
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "Sometimes, going the extra mile means making a little holiday…",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/fedex_fedex-truly-went-above-and-beyond-when-gifts-activity-7536498051822047232-9NSm",
+   "rx": 342,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "¡Seguimos sumando experiencia y talento a nuestra asociación!",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/ager-gt_ager-tiba-nuevoasociado-activity-7533959296192135168-8jNN",
+   "rx": 35,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "¡La logística también es parte de la transición energética!",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/ager-gt_ager-tiba-nuevoasociado-ugcPost-7534003956818292736-4gVa",
+   "rx": 26,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "¿Hace cuánto no compartes una conversación sin hablar de pendientes?",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/tibagroup_aeqnica-movingexperiences-aeqnica-activity-7536542711059828736-m8eh",
+   "rx": 91,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "For a leading electric vehicle manufacturer expanding in…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/dp-world_how-we-helped-a-leading-ev-manafacturer-scale-activity-7536610654288498688-KbKT",
+   "rx": 131,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-09",
+   "t": "That’s a wrap on Day 1 of EESA Shanghai 2026!",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_eesa-shanghai-2026-activity-7536625746417606657-dE5f",
+   "rx": 226,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "Maersk and CIMC Wetrans expand logistics capabilities at…",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-logistics-supplychains-activity-7536671051641053184-3Aom",
+   "rx": 189,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "Every golfer starts somewhere.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_smartlogisticstoatee-tommyfleetwoodacademydubai-activity-7536672999396249601-ck5N",
+   "rx": 223,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "What’s the biggest supply chain challenge right now?",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_whats-challenging-supply-chains-right-now-activity-7536716569104621568-QNpa",
+   "rx": 107,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "Esto es . Esta fue la quinta edición.",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/tibagroup_futura-v-foro-de-tiba-foro-de-log%C3%ADstica-ugcPost-7536459576624336896-TNVl",
+   "rx": 62,
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "A lot of boxes. Across a lot of industries.",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/dhl_wait-where-do-you-work-again-activity-7536792025354985473-QC3H",
+   "rx": 68,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "When you have multiple reefer shipments on the move, knowing…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_captain-peter-activity-7536806986789777408-qdqN",
+   "rx": 77,
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "Think of a freight forwarder as a route designer, a…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/fedex_freightforwarding-globallogistics-fedexlogistics-activity-7536820314635194369-AO-N",
+   "rx": 327,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "As prioridades dos consumidores estão mudando.",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7536837138135416832-TMN2",
+   "rx": 5,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "Brindamos por un año de desafíos, aprendizajes y logros compartidos.",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/tibagroup_movingexperiences-activity-7536839443283103745-9Wtm",
+   "rx": 85,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-10",
+   "t": "Consumer priorities are changing.",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7536867337237393409-Q8bX",
+   "rx": 16,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "At our Smart Series during the 2026 Nedbank Golf Challenge,…",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/dp-world_at-our-smart-series-during-the-2026-nedbank-activity-7537018390784278528-pKoO",
+   "rx": 291,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "That's a wrap on EESA Shanghai 2026!",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/maersk-group_eesa2026-energystorage-projectlogistics-activity-7537033543676387331-Qte1",
+   "rx": 246,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "Life-saving medicines require precise temperature control at…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/dp-world_life-saving-medicines-require-precise-temperature-activity-7537063746532220928-wMI-",
+   "rx": 83,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "More capacity and more efficient cargo handling at one of…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-apmterminals-globaltrade-activity-7537066890444136448-u4ck",
+   "rx": 402,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "We're thrilled to have received two awards at the adidas…",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/maersk-group_were-thrilled-to-have-received-two-awards-activity-7537094205324648448-kMY1",
+   "rx": 530,
+   "dest": false
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "We are pleased to announce the appointment of Nigel Wilkins…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/omnilogistics-_omnilogistics-leadership-activity-7537139208616898560-LnOl",
+   "rx": 304,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "What does it take to support one of Europe's most important…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_what-does-it-take-to-support-one-of-europes-activity-7537154456610672640-C3_U",
+   "rx": 294,
+   "dest": false
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "¿Cómo responder cuando las condiciones cambian?",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/ransa_ransafrentealfen-ransaperaeq-ransaecuador-activity-7537164364110434304-K4wj",
+   "rx": 57,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "Ganhos de produtividade podem ser uma das maiores…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7537169325993054208-3cZj",
+   "rx": 12,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "Productivity gains may be one of AI's biggest opportunities…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7537199528760733696-ejRx",
+   "rx": 29,
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "¡20 años acercando al Perú al mundo!",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/sandoval-s%2Ea%2E_dinet-aeropuertosdelperaeq-adp-activity-7537214798112051200-2PFA",
+   "rx": 54,
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "Nos enorgullece ser parte de proyectos que impulsan el…",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/tibagroup_caso-de-%C3%A9xito-activity-7537229773312290817-J9Mp",
+   "rx": 37,
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-11",
+   "t": "La Excelencia Operacional: Personas.",
+   "fmt": "PDF",
+   "url": "https://www.linkedin.com/posts/sandoval-s%2Ea%2E_art%C3%ADculo-ximena-d%C3%A1vila-activity-7537282578429542400-YFf2",
+   "rx": 16,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-12",
+   "t": "As mudanças demográficas estão remodelando o futuro da…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7537531713778847745-5rs6",
+   "rx": 19,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-12",
+   "t": "Demographic shifts are reshaping the future of logistics in…",
+   "fmt": "Img",
+   "url": "https://www.linkedin.com/posts/maersk-group_supplychain-logistics-latinamerica-activity-7537561913958928385-L2pE",
+   "rx": 13,
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-13",
+   "t": "Meet our Chief Officer who turns our vessels into floating…",
+   "fmt": "Carr",
+   "url": "https://www.linkedin.com/posts/maersk-group_lifeatsea-creativity-painting-activity-7537773310764470272-A98n",
+   "rx": 554,
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "f": "2026-12-07",
+   "t": "Su aula número 50 en el callao",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/DgqE7_3HPjZ/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "f": "2026-12-10",
+   "t": "Kaizen en el flujo de contenedores refrigerados",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/Dgx-RrFFSqL/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-10",
+   "t": "¿cuántos proveedores necesitas? idealmente, uno",
+   "fmt": "",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02ctSpt6ToyycH5CGGTeHPXVXnVkXs67MKyzp4ygVVq54bKcY5rLsnUyaLYAXtyMWul",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-12-08",
+   "t": "Una mirada de cerca a un terminal",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/Dgp_d_xlQVv/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-12-11",
+   "t": "Camiones eléctricos entre almacén y puerto",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/DgxWgQ_h4z1/",
+   "dest": false
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "f": "2026-12-11",
+   "t": "Tli wrapped 2026",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/Dg0GT7-GwEC/",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-12-07",
+   "t": "Sharf wrapped 2026: el año como playlist",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/Dgqp51mGo6H/",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-12-12",
+   "t": "Obvio que hacemos envíos a todo el perú",
+   "fmt": "",
+   "url": "https://www.instagram.com/p/Dg5EfEORjbJ/",
+   "dest": false
+  }
+ ]
+}

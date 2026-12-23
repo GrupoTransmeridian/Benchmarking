@@ -1,0 +1,893 @@
+{
+ "desde": "2026-12-21",
+ "hasta": "2026-12-23",
+ "creado": "2026-12-23T15:00:00Z",
+ "fuente": "Claude en Chrome",
+ "cuentas": [
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "seg": 336000,
+   "exacto": false
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "seg": 176000,
+   "exacto": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "seg": 3100000,
+   "exacto": false
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "seg": 1700000,
+   "exacto": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "seg": 300936,
+   "exacto": true
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "seg": 2600000,
+   "exacto": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "seg": 3300000,
+   "exacto": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "seg": 389030,
+   "exacto": true
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "seg": 2900000,
+   "exacto": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "seg": 544000,
+   "exacto": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "seg": 11731,
+   "exacto": true
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "seg": 96000,
+   "exacto": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "seg": 25000,
+   "exacto": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "INSTAGRAM",
+   "seg": 2943,
+   "exacto": true
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "seg": 68000,
+   "exacto": false
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "seg": 27000,
+   "exacto": false
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "seg": 19000,
+   "exacto": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "seg": 2700000,
+   "exacto": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "seg": 3200000,
+   "exacto": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "seg": 571280,
+   "exacto": true
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "seg": 128000,
+   "exacto": false
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 37000,
+   "exacto": false
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "seg": 14000,
+   "exacto": false
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "FACEBOOK",
+   "seg": 2200,
+   "exacto": false
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "seg": 579,
+   "exacto": true
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "LINKEDIN",
+   "seg": 7600,
+   "exacto": false
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "FACEBOOK",
+   "seg": 3400,
+   "exacto": false
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "INSTAGRAM",
+   "seg": 381,
+   "exacto": true
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 21000,
+   "exacto": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "seg": 8100,
+   "exacto": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "seg": 938,
+   "exacto": true
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "seg": 44000,
+   "exacto": false
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "seg": 35000,
+   "exacto": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "seg": 26800,
+   "exacto": true
+  },
+  {
+   "e": "COSMOS",
+   "r": "LINKEDIN",
+   "seg": 11000,
+   "exacto": false
+  },
+  {
+   "e": "COSMOS",
+   "r": "FACEBOOK",
+   "seg": 1100,
+   "exacto": false
+  },
+  {
+   "e": "ADUALINK",
+   "r": "LINKEDIN",
+   "seg": 2100,
+   "exacto": false
+  }
+ ],
+ "nota": "",
+ "total": 68,
+ "posts": [
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "Bienvenida a Logisfashion Chile",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540816978408669184/",
+   "dest": false,
+   "rx": 71,
+   "cm": 1,
+   "sh": 12
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Embajadores Ransa: un primer año",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541148089764683776/",
+   "dest": true
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Seguimos creciendo en Latinoamérica (Logisfashion)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541139126633275392/",
+   "dest": false
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "Dos reconocimientos de Minera Las Bambas",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541510459481493504/",
+   "dest": false
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Bienvenida a Logisfashion Chile",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2071737616868052/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "Lo más inusual que te han entregado (newsletter Delivered)",
+   "fmt": "Artículo",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540774342872203264/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Guess Where: desafío de geografía F1",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541126247762800640/",
+   "dest": true,
+   "rx": 43,
+   "cm": 5,
+   "sh": 3
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "Saludo de fiestas",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541503101720141824/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Desafío de geografía (F1)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1626264192865169",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-12-22",
+   "t": "Budapest: el Puente de la Libertad",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/dhl_global/p/DhQUy1piAJ1/",
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "De las fiestas al comercio global: cierre de año",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541135185669578754/",
+   "dest": false,
+   "rx": 86,
+   "cm": 6,
+   "sh": 6
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Con FedEx nadie se queda sin regalo",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1689372023231169",
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-12-21",
+   "t": "Las fiestas están en buenas manos",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/fedex/reel/DhOIlZ6uoCS/",
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-12-22",
+   "t": "Regalo de último minuto: envío overnight",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/fedex/reel/DhQnM5WT6nw/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "Caso: farmacéutica líder de India",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540733029963603968/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "De Jebel Ali a Paramaribo",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541050219677872128/",
+   "dest": false,
+   "rx": 231,
+   "cm": 11,
+   "sh": 11
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "De Jebel Ali a Paramaribo (carrusel)",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541384873865846784/",
+   "dest": false,
+   "rx": 94,
+   "cm": 13,
+   "sh": 7
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Hasta Papá Noel necesita a los mejores",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1773657007705100/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "f": "2026-12-21",
+   "t": "Hasta Papá Noel necesita a los mejores",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/dpworld.peru/reel/DhOIEj_Jpbh/",
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "No podemos terminar el año sin compartir este momento",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541268845831979008/",
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "La magia de la Navidad está en compartir",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541502898501865472/",
+   "dest": false
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "La planificación de inventarios también requiere espacio",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1680615074106802",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "Detrás de cada red logística están las personas",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540705964430270464/",
+   "dest": false,
+   "rx": 123,
+   "cm": 8,
+   "sh": 6
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "La tecnología puede transformar la logística (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540763006733942784/",
+   "dest": false,
+   "rx": 29,
+   "cm": 6,
+   "sh": 1
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "La nueva generación de consumidores (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540793207761084416/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "Technology can transform logistics (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540793209174536192/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "The next generation of consumers (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540839374255628289/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Nuevas conexiones en las Américas",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541069706359676928/",
+   "dest": false,
+   "rx": 135,
+   "cm": 5,
+   "sh": 11
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "¿Qué desbloqueará la IA en la cadena de suministro?",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541096742448967680/",
+   "dest": false,
+   "rx": 88,
+   "cm": 9,
+   "sh": 8
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Nearshoring: más orígenes, más proveedores",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541117893397364736/",
+   "dest": false,
+   "rx": 23,
+   "cm": 2,
+   "sh": 2
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Las próximas oportunidades comerciales de América Latina (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541155592791388162/",
+   "dest": true,
+   "rx": 7,
+   "cm": 2,
+   "sh": 1
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Latin America's next trade opportunities (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541185795521531904/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "De scooters eléctricos en India a cargueros aéreos",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541427574363561984/",
+   "dest": false,
+   "rx": 72,
+   "cm": 4,
+   "sh": 10
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "Senegal: certificación Label 2",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541471937437339648/",
+   "dest": false,
+   "rx": 42,
+   "cm": 3,
+   "sh": 1
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Cuando la calidad del producto importa",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1821759685781566/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Detrás de cada red logística están las personas",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/Maersk/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Las rutas pueden cambiar, tu carga no",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/Maersk/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "A tecnologia pode transformar a logística (PT)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1620809040082470",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "La tecnología puede transformar la logística (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1620809026749138",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "La nueva generación de consumidores (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1620939020069472",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "La tecnología puede transformar la logística (ES, 2.ª)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1620939006736140",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "A nova geração de consumidores (PT)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1620938986736142",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "The next generation of consumers (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1621102696719771",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "¿Qué se esconde bajo la superficie esta Navidad?",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/Maersk/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Diciembre decide febrero",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/Maersk/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-21",
+   "t": "Nearshoring: más orígenes, más proveedores (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1621540080009366",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Nuevas conexiones en las Américas",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/4131996283768935/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "¿Qué desbloqueará la IA en la cadena de suministro?",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1191832433190950/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Nearshoring: more origins, more suppliers (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1621908339972540",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Las próximas oportunidades comerciales de América Latina (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1622048249958549",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "As próximas oportunidades comerciais (PT)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1622048236625217",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Latin America's next trade opportunities (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1622171326612908",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-23",
+   "t": "De scooters eléctricos en India a cargueros aéreos",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/Maersk/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-23",
+   "t": "Senegal: certificación Label 2",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1623083816521659",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-12-23",
+   "t": "De scooters eléctricos en India a cargueros aéreos",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/maersk_official/reel/DhSR9C9zwsf/",
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Nueva ubicación en Alicante (España)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541177536496566272/",
+   "dest": false,
+   "rx": 41,
+   "cm": 2,
+   "sh": 10
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "Repost de un colaborador",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541494102333419520/",
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-23",
+   "t": "¿Carga de Maputo a Afungi?",
+   "fmt": "Texto/enlace",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541507571808038912/",
+   "dest": false
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "LCL siempre se tomó su tiempo",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540763129551646720/",
+   "dest": false,
+   "rx": 49,
+   "cm": 1,
+   "sh": 5
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "IV Feria de Emprendimiento",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541241849387094016/",
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "La verdadera ventaja en operaciones de alta exigencia",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541240657592451072/",
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "La verdadera ventaja en operaciones de alta exigencia",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1814536004014524",
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-12-22",
+   "t": "La verdadera ventaja en operaciones de alta exigencia",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/forbis_logistics/p/DhQ7UF-FqjN/",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-12-21",
+   "t": "Cuando una entrega se retrasa, el cliente necesita saber qué pasa",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540799898644922368/",
+   "dest": true
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Así de seguro y rápido es enviar con Sharf",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/holasharf/videos/",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-12-22",
+   "t": "Así de seguro y rápido es enviar con Sharf",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/holasharf/reel/DhRKJRJTB3A/",
+   "dest": false
+  },
+  {
+   "e": "COSMOS",
+   "r": "LINKEDIN",
+   "f": "2026-12-22",
+   "t": "Conectamos caminos, acompañamos negocios",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541206788688326656/",
+   "dest": false
+  },
+  {
+   "e": "COSMOS",
+   "r": "FACEBOOK",
+   "f": "2026-12-22",
+   "t": "Conectamos caminos, acompañamos negocios",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/photo/?fbid=1199482086158904",
+   "dest": false
+  }
+ ],
+ "excel": "excels/Bench_RRSS_GT_21-27dic.xlsx",
+ "excelNombre": "Bench RRSS GT · 21-27 dic (al 23)"
+}

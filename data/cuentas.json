@@ -1,0 +1,208 @@
+{
+ "cuentas": [
+  {
+   "e": "RANSA",
+   "color": "00993F",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK"
+   ]
+  },
+  {
+   "e": "DHL",
+   "color": "FFCC00",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "FEDEX",
+   "color": "FF7A09",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "DP WORLD",
+   "color": "413E97",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "TRAMARSA",
+   "color": "132680",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "DINET",
+   "color": "57AE2B",
+   "redes": [
+    "LINKEDIN"
+   ]
+  },
+  {
+   "e": "FARGO",
+   "color": "0967B1",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK"
+   ]
+  },
+  {
+   "e": "MAERSK",
+   "color": "41B0D4",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "TIBA",
+   "color": "DA291C",
+   "redes": [
+    "LINKEDIN"
+   ]
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "color": "C52030",
+   "redes": [
+    "LINKEDIN"
+   ]
+  },
+  {
+   "e": "TLI GROUP",
+   "color": "00B050",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "color": "0053A0",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "color": "0053A0",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "SHARF",
+   "color": "C52030",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK",
+    "INSTAGRAM"
+   ]
+  },
+  {
+   "e": "COSMOS",
+   "color": "0053A0",
+   "redes": [
+    "LINKEDIN",
+    "FACEBOOK"
+   ]
+  },
+  {
+   "e": "ADUALINK",
+   "color": "00B050",
+   "redes": [
+    "LINKEDIN"
+   ]
+  }
+ ],
+ "urls": {
+  "RANSA": {
+   "LINKEDIN": "https://www.linkedin.com/company/ransa/",
+   "FACEBOOK": "https://www.facebook.com/ransa.comercialsa/"
+  },
+  "DHL": {
+   "LINKEDIN": "https://www.linkedin.com/company/dhl/",
+   "FACEBOOK": "https://www.facebook.com/dhl",
+   "INSTAGRAM": "https://www.instagram.com/dhl_global/"
+  },
+  "FEDEX": {
+   "LINKEDIN": "https://www.linkedin.com/company/fedex/",
+   "FACEBOOK": "https://www.facebook.com/FedEx/",
+   "INSTAGRAM": "https://www.instagram.com/fedex/"
+  },
+  "DP WORLD": {
+   "LINKEDIN": "https://www.linkedin.com/company/dp-world/",
+   "FACEBOOK": "https://www.facebook.com/DPWorld/",
+   "INSTAGRAM": "https://www.instagram.com/dpworld.peru/"
+  },
+  "TRAMARSA": {
+   "LINKEDIN": "https://www.linkedin.com/company/trabajos-mar-timos-s.a./",
+   "FACEBOOK": "https://www.facebook.com/TramarsaOficial/",
+   "INSTAGRAM": "https://www.instagram.com/tramarsaperu/"
+  },
+  "DINET": {
+   "LINKEDIN": "https://www.linkedin.com/company/sandoval-s.a./"
+  },
+  "FARGO": {
+   "LINKEDIN": "https://www.linkedin.com/company/fargoline-sa/",
+   "FACEBOOK": "https://www.facebook.com/Fargoline"
+  },
+  "MAERSK": {
+   "LINKEDIN": "https://www.linkedin.com/company/maersk-group/",
+   "FACEBOOK": "https://www.facebook.com/Maersk/",
+   "INSTAGRAM": "https://www.instagram.com/maersk_official/"
+  },
+  "TIBA": {
+   "LINKEDIN": "https://www.linkedin.com/company/tibagroup/"
+  },
+  "OMNI LOGISTICS": {
+   "LINKEDIN": "https://www.linkedin.com/company/omnilogistics-/"
+  },
+  "TLI GROUP": {
+   "LINKEDIN": "https://www.linkedin.com/company/corporaci%C3%B3n-tli/",
+   "FACEBOOK": "https://www.facebook.com/TecnicaLogisticaIntegral/",
+   "INSTAGRAM": "https://www.instagram.com/grupo_tli/"
+  },
+  "NEW TRANSPORT": {
+   "LINKEDIN": "https://www.linkedin.com/company/newtransport-net/",
+   "FACEBOOK": "https://www.facebook.com/NewTransport.net/",
+   "INSTAGRAM": "https://www.instagram.com/newtransport.sa/"
+  },
+  "FORBIS LOGISTICS": {
+   "LINKEDIN": "https://www.linkedin.com/company/forbis-logistics/",
+   "FACEBOOK": "https://www.facebook.com/forbislogistics/",
+   "INSTAGRAM": "https://www.instagram.com/forbis_logistics/"
+  },
+  "SHARF": {
+   "LINKEDIN": "https://www.linkedin.com/company/sharf/",
+   "FACEBOOK": "https://www.facebook.com/holasharf/",
+   "INSTAGRAM": "https://www.instagram.com/holasharf/"
+  },
+  "COSMOS": {
+   "LINKEDIN": "https://www.linkedin.com/company/cosmos-pe/",
+   "FACEBOOK": "https://www.facebook.com/aihcosmos"
+  },
+  "ADUALINK": {
+   "LINKEDIN": "https://www.linkedin.com/company/adualinksac/"
+  }
+ }
+}

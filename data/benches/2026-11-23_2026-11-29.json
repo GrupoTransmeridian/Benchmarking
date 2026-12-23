@@ -1,0 +1,1804 @@
+{
+ "desde": "2026-11-23",
+ "hasta": "2026-11-29",
+ "creado": "2026-12-23T16:50:00Z",
+ "fuente": "Apify (benchmark de noviembre)",
+ "total": 158,
+ "nota": "Seguidores tomados de tu hoja de la semana.",
+ "cuentas": [
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "seg": 334282,
+   "exacto": true
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "seg": 176000,
+   "exacto": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "seg": 3069473,
+   "exacto": true
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "seg": 1700000,
+   "exacto": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "seg": 296000,
+   "exacto": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "seg": 2581096,
+   "exacto": true
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK"
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "seg": 388000,
+   "exacto": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "seg": 2871529,
+   "exacto": true
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "seg": 540000,
+   "exacto": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "seg": 11600,
+   "exacto": true
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "seg": 95066,
+   "exacto": true
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "seg": 25000,
+   "exacto": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "INSTAGRAM",
+   "seg": 2926,
+   "exacto": true
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "seg": 67417,
+   "exacto": true
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "seg": 26930,
+   "exacto": true
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "seg": 19000,
+   "exacto": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "seg": 2645238,
+   "exacto": true
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "seg": 3200000,
+   "exacto": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "seg": 536000,
+   "exacto": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "seg": 127181,
+   "exacto": true
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 36728,
+   "exacto": true
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "seg": 13646,
+   "exacto": true
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "FACEBOOK",
+   "seg": 2200,
+   "exacto": true
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "seg": 575,
+   "exacto": true
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "LINKEDIN"
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "FACEBOOK"
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "INSTAGRAM"
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 20578,
+   "exacto": true
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "seg": 8100,
+   "exacto": true
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "seg": 927,
+   "exacto": true
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "seg": 43693,
+   "exacto": true
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "seg": 35000,
+   "exacto": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "seg": 26700,
+   "exacto": true
+  },
+  {
+   "e": "COSMOS",
+   "r": "LINKEDIN",
+   "seg": 1100,
+   "exacto": true
+  },
+  {
+   "e": "COSMOS",
+   "r": "FACEBOOK"
+  },
+  {
+   "e": "ADUALINK",
+   "r": "LINKEDIN",
+   "seg": 2100,
+   "exacto": true
+  }
+ ],
+ "posts": [
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "A new generation of cargo is changing global trade.",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/karsten-kildahl-01ba145_a-new-generation-of-cargo-is-changing-global-activity-7530558295313432576-JF_A",
+   "dest": false,
+   "rx": 994
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "𝐇𝐨𝐲 𝐥𝐚 𝐫𝐞𝐬𝐢𝐥𝐢𝐞𝐧𝐜𝐢𝐚 𝐝𝐞 𝐥𝐚 𝐜𝐚𝐝𝐞𝐧𝐚 𝐝𝐞 𝐬𝐮𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐨 𝐞𝐬 𝐮𝐧𝐚 𝐝𝐞𝐜𝐢𝐬𝐢ó𝐧…",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/nerea-torres-eguen_futura-mercosur-supplychain-ugcPost-7529830171181371392-x8SI",
+   "dest": false,
+   "rx": 21
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-23",
+   "t": "Peak has become the operating baseline.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0RDtXa5rrePsq6iK7tadFJddKST2yFaH4EswL7ZeLd3GGQE2eytHcJvfrrscUURxbl",
+   "dest": false,
+   "rx": 138
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-11-23",
+   "t": "You see wind farms. We see everything it takes to keep them moving.",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgFWXBgK17H/",
+   "dest": false,
+   "rx": 3426
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-11-23",
+   "t": "You see wind farms. We see everything it takes to keep them moving.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1477542764352526/",
+   "dest": false,
+   "rx": 2475
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "The energy transition doesn’t just depend on what we build.",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dhl_you-see-wind-farms-we-see-activity-7530633248964665345--m4T",
+   "dest": false,
+   "rx": 114
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "¿Sabes si la mercancía que importas entra en el ?",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/tibagroup_est%C3%A1s-preparado-para-el-eudr-la-cuenta-activity-7530640938696724480-wAUu",
+   "dest": false,
+   "rx": 23
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "What if your freight forwarding business could reach more markets?",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_what-if-your-freight-forwarding-business-activity-7530645870590066688-2aps",
+   "dest": false,
+   "rx": 357
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-23",
+   "t": "What if your freight forwarding business could reach more markets?",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2127367388143783/",
+   "dest": false,
+   "rx": 69
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "Si cambia la fecha de una carga, ¿todas las áreas ajustan su plan?",
+   "fmt": "Texto/enlace",
+   "url": "https://www.linkedin.com/posts/sharf_logaedsticaintegral-comercioexterior-sharf-activity-7530646604165390338-bmzC",
+   "dest": false,
+   "rx": 9
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-11-23",
+   "t": "The mustache is back, but it's about much more than facial hair.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1115862521430200/",
+   "dest": false,
+   "rx": 157
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-11-23",
+   "t": "The mustache is back, but it's about much more than facial hair.",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgFp1Uux1_V/",
+   "dest": false,
+   "rx": 156
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "As global trade continues to evolve, how can businesses…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/fedex_as-global-trade-continues-to-evolve-how-activity-7530673704394125321-H_of",
+   "dest": false,
+   "rx": 220
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "¡Así vivimos nuestro 𝐓𝐨𝐫𝐧𝐞𝐨 𝐓𝐋𝐈 𝟐𝟎𝟐𝟔!",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/corporaci%C3%B3n-tli_somostli-pasiaejntli-torneotli2026-activity-7530676738356473858-YN2m",
+   "dest": false,
+   "rx": 46
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "¿Por dónde empieza la prevención frente al Fenómeno El Niño?",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/ransa_conoce-nuestras-acciones-activity-7530692636555419648-V0ZE",
+   "dest": false,
+   "rx": 71
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "f": "2026-11-23",
+   "t": "¿Sabías que nuestra infraestructura portuaria también puede…",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgGBy9lQP8D/",
+   "dest": false,
+   "rx": 121
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "En Sharf, trabajamos para reducir nuestra huella de carbono:…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/sharf_huella-de-carbono-per%C3%BA-activity-7530745863447572480-DtIw",
+   "dest": false,
+   "rx": 11
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-11-23",
+   "t": "Honestly we’ve always been obsessed with",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgGlzyjAfUA/",
+   "dest": false,
+   "rx": 338
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-11-23",
+   "t": "Honestly we’ve always been obsessed with",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/995902499747640/",
+   "dest": false,
+   "rx": 653
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-23",
+   "t": "Seeing supply chain changes early gives your air freight strategy.",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_air-freight-to-2030-activity-7530850242221768704-puks",
+   "dest": false,
+   "rx": 61
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-23",
+   "t": "Seeing supply chain changes early gives your air freight strategy.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid029U1yMhhWn8YCtUBgVeyfKGMQfMW6eVj47U9Pv8Bt4SfZbmdCFFMunWFHGEWMxscsl",
+   "dest": false,
+   "rx": 120
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "Ever wondered what it takes to keep fresh produce fresh while…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_how-technology-helps-keep-fresh-produce-fresh-activity-7530918660874633216-tTEa",
+   "dest": false,
+   "rx": 180
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "As global trade patterns change, businesses need to balance…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/dp-world_as-global-trade-patterns-change-businesses-activity-7530919365014134784-Pa0B",
+   "dest": false,
+   "rx": 295
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Ever wondered what it takes to keep fresh produce fresh while…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1669165381452629/",
+   "dest": false,
+   "rx": 124
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Automation drives continuous supply chain improvement,…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1204518965423769/",
+   "dest": false,
+   "rx": 343
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "Delivery window: Yesterday, Nov 23, 2026 Destination: outside…",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/maersk-group_internet-outages-flights-hacks-rogue-ai-activity-7530954720652431360-DguY",
+   "dest": false,
+   "rx": 80
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Three continents. Three colleagues.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2057213175151661/",
+   "dest": false,
+   "rx": 1087
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-11-24",
+   "t": "Winter is just around the corner, and many parts of the world…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgH6kn6FfLH/",
+   "dest": false,
+   "rx": 3000
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Seeing supply chain changes early gives your air freight strategy.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02ZqJhffN4eVdUB1Tv1J3t8ks6aPq23dT28o7CGDeyVDEnrXw3q6Gf45hJR2V3WsTTl",
+   "dest": false,
+   "rx": 107
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "Seeing supply chain changes early gives your air freight strategy.",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_air-freight-to-2030-activity-7530971035106484224-mALy",
+   "dest": false,
+   "rx": 27
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Delivery window: Yesterday, Nov 23, 2026 Destination: outside…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid021dV7ZS8ck1EQ6CnxgnA5xE8TkVm7feuBybS8BfXTj8jFwNdFmr2aKgKLZWtNS1unl",
+   "dest": false,
+   "rx": 113
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "Can you guess which country is shaping an increasingly…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dhl_guess-where-activity-7530994857251860480-UzUa",
+   "dest": false,
+   "rx": 70
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "We've completed the expansion of our berth to 800 metres at…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1141937388626323/",
+   "dest": false,
+   "rx": 81
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-11-24",
+   "t": "Three continents. Three colleagues.",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgIOkSKQXV-/",
+   "dest": false,
+   "rx": 2068
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "We keep an eye on the ever-changing landscape of U.S.",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/omnilogistics-_omni-logistics-activity-7531038811846283264-IZnP",
+   "dest": false,
+   "rx": 52
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "f": "2026-11-24",
+   "t": "¡La cancha vibró con nuestra PASIÓN TLI!",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgIkBNPGxxs/",
+   "dest": false,
+   "rx": 39
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "Small businesses are preparing for a holiday season where…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/fedex_fedex-2026-holiday-trends-report-small-business-activity-7531066144716423170-czwI",
+   "dest": false,
+   "rx": 105
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Centroamérica gana peso como corredor logístico hacia Norteamérica.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid02L1NmjULydRceJP63TQn5evW6DZb7tZYY9oD6bftuyMg89tFZd56fpxQMu4AANBJ3l",
+   "dest": false,
+   "rx": 0
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-11-24",
+   "t": "Centroamérica gana peso como corredor logístico hacia Norteamérica.",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgIvLMfFi0O/",
+   "dest": false,
+   "rx": 35
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "Centroamérica gana peso como corredor logístico hacia Norteamérica.",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_centroam%C3%A9rica-como-hub-estrat%C3%A9gico-activity-7531081463455412224-B9Yp",
+   "dest": false,
+   "rx": 19
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "¡Grandes equipos, grandes victorias y una misma PASIÓN TLI!",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/TecnicaLogisticaIntegral/posts/pfbid02dv5Db3dTMT3oVde5svKv3X4oJ61wa8XPdoQdWhjd96yu1yF8zFqfN7b39qwPPM8jl",
+   "dest": false,
+   "rx": 33
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "En esta nueva edición de , conoce cómo nuestra experiencia,…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1167582912585263/",
+   "dest": false,
+   "rx": 408
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-11-24",
+   "t": "En esta nueva edición de , conoce cómo nuestra experiencia,…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/ransa_conoce-m%C3%A1s-de-nuestros-servicios-activity-7531100195355529217-GaCm",
+   "dest": false,
+   "rx": 31
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-11-24",
+   "t": "Cada envío de Tifa Grados Rescate Animal es un fondo para…",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgI9EHoCAjB/",
+   "dest": false,
+   "rx": 131
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Tifa Grados, fundadora de Rescate Animal, nos cuenta cómo sus…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1145988644589106/",
+   "dest": false,
+   "rx": 9
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-11-24",
+   "t": "Shorter days, same delivery hustle...now that's a power",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgJClvrFH0K/",
+   "dest": false,
+   "rx": 546
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Shorter days, same delivery hustle...now that's a power",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1685922072888302/",
+   "dest": false,
+   "rx": 509
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-24",
+   "t": "Tomorrow, we go live!",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0ghAChCmC8PPwZuiC4gTmMRAVyXSmC8bqgauefPQmKMDGJMLZ91Fv6rmWR9p55yUql",
+   "dest": false,
+   "rx": 48
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Our Distribution Centre in the Netherlands is home to the…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dp-world_automation-at-scale-activity-7531241379331629057-ehua",
+   "dest": false,
+   "rx": 243
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Our Distribution Centre in the Netherlands is home to the…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/DPWorld/posts/pfbid02kggbLQG919uN1YNwMhcsVsjL3cxkbkoc6eaSaS3KY72fHv8d5t4wqYpN5e7Pzcqzl",
+   "dest": false,
+   "rx": 58
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Uncertainty cannot always be avoided, but supply chains can…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/41375900965330360/",
+   "dest": false,
+   "rx": 155
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "One point of contact.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-booking-services-activity-7531250325584764928-oFvi",
+   "dest": false,
+   "rx": 43
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "One point of contact.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2291884748374988/",
+   "dest": false,
+   "rx": 251
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Six locations along Romania’s Black Sea coast have been…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2247368169209663/",
+   "dest": false,
+   "rx": 53
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Moving cargo through West Africa?",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0wQXXvrG8Qht134hr5BBfEfbDVMsNsJjRnfdpv8ZRoDCGjpCw1ELgYAondLNcYdXRl",
+   "dest": false,
+   "rx": 467
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "In West Africa, the journey does not end when cargo reaches the port.",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/maersk-group_maerskimea-westafrica-supplychain-activity-7531280525370585088-Cvu3",
+   "dest": false,
+   "rx": 255
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Bonded and ready Be ready for headroom at the scale peak…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02WqfM1RLQYBuvQqsecHLWxDGzLJkpEkMWBEDquSo2xPFDaJWrkFWKrksq1Ya61irFl",
+   "dest": false,
+   "rx": 96
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Maersk and Morocco’s National Railway Groupe ONCF have signed…",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-and-moroccos-national-railway-activity-7531307670327382016-Ppg-",
+   "dest": false,
+   "rx": 789
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Maersk and Morocco’s National Railway Groupe ONCF have signed…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02tWLpwX53HjgdSRSBKqtRrxLwasvH7oNntTcHf6hvNFaGUaJDHfngbhYvwkDJrhJol",
+   "dest": false,
+   "rx": 818
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Where will India's next phase of trade growth come from, and…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dp-world_building-resilient-supply-chains-for-indias-activity-7531310813190656000-fjZN",
+   "dest": false,
+   "rx": 109
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Your Black Friday shopping future is written in the cards!",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/dhl/posts/pfbid02tGUPKnDfPM5rr4kr9PURWWZ4Qz4Ws1CUg1HPeyshTXEVf1DTN2SgjZ4mPQyNMrh4l",
+   "dest": false,
+   "rx": 198
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Our country manager in Chile, Francisco Comparini, will…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/omnilogistics-_omnilogistics-omnichile-omnilatam-activity-7531349172554248192-OuIa",
+   "dest": false,
+   "rx": 37
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Ready to put your fitness to the test?",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1460807038997490/",
+   "dest": false,
+   "rx": 304
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Think all your customers shop the same way?",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dhl_black-friday-shopping-according-to-generations-activity-7531356544618291201-7qSJ",
+   "dest": false,
+   "rx": 49
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-11-25",
+   "t": "We see a lot of parcels in your future… but what does your…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgKzVCpGZgT/",
+   "dest": false,
+   "rx": 154
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Sostener una operación con excelencia también significa…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/fargoline-sa_eliminaci%C3%B3n-de-la-violencia-contra-la-mujer-activity-7531397042405990400-c-df",
+   "dest": false,
+   "rx": 13
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Sostener una operación con excelencia también significa…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Fargoline/posts/pfbid02FdF7ws5RKAhDj5yn4DFTZwesJBte6ADWVwvNYo7ZeiiWnM224xN5CYfLDrWQV7Nil",
+   "dest": false,
+   "rx": 14
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "¡Presentamos GTI by New Transport!",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2017544666244700/",
+   "dest": false,
+   "rx": 171
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "INSTAGRAM",
+   "f": "2026-11-25",
+   "t": "¡Presentamos GTI by New Transport!",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgLFFEWieWE/",
+   "dest": false,
+   "rx": 17
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "En una cadena logística que cruza fronteras, crecer de forma…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_eliminaci%C3%B3n-de-la-violencia-contra-la-mujer-activity-7531414374708813824-x5y-",
+   "dest": false,
+   "rx": 12
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "En una cadena logística que cruza fronteras, crecer de forma…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid02xWjyYo9Srs2cSRCZz2Jg282vNq41a8VichAhvVyAY58mUi68V2GxGRK8gH9q1sKHl",
+   "dest": false,
+   "rx": 2
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "¡Presentamos GTI by New Transport!",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/newtransport-net_newtransport-gti-agroexportaciaejn-activity-7531414691424788481-QaV6",
+   "dest": false,
+   "rx": 46
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-11-25",
+   "t": "En una cadena logística que cruza fronteras, crecer de forma…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgLHLs8lmoG/",
+   "dest": false,
+   "rx": 28
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "f": "2026-11-25",
+   "t": "Transformar el comercio es acompañar el crecimiento de…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgLLYYRm_1-/",
+   "dest": false,
+   "rx": 54
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "¿Qué puedes medir hoy para evitar que un retraso se repita mañana?",
+   "fmt": "Texto/enlace",
+   "url": "https://www.linkedin.com/posts/sharf_distribuciaejnnacional-logaedstica-sharf-activity-7531445183519875072-zdI-",
+   "dest": false,
+   "rx": 15
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Es asegurar espacios libres de violencia donde entre todos .",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/4684880951789205/",
+   "dest": false,
+   "rx": 448
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Es asegurar espacios libres de violencia donde entre todos .",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/ransa_llevarbienestar-noscuidamos-ransamultilatina-activity-7531447088547807232-WH22",
+   "dest": false,
+   "rx": 25
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Delivery scheduled cooking started dinner & grandma's gravy…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2689769344831533/",
+   "dest": false,
+   "rx": 480
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-11-25",
+   "t": "Delivery scheduled cooking started dinner & grandma's gravy…",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgLaB2OT7Gi/",
+   "dest": false,
+   "rx": 312
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "¡Únete a nuestro equipo!",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/ransa.comercialsa/posts/pfbid0acX7cnivRWDdbUh31cxWL1uR2tM4C3wcJgb2U1T6LHS7rbSZxByJtmbx32nJnrNgl",
+   "dest": false,
+   "rx": 6
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Esta batalla la damos en equipo Para que un pedido salga de…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/holasharf/posts/pfbid0QiQJDN5hz939qvvUAvfonpoayjf6AxqyX5KNULswuYGW11nU2Acv6tLUUbPwUg4Sl",
+   "dest": false,
+   "rx": 10
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-11-25",
+   "t": "Esta batalla la damos en equipo Para que un pedido salga de…",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/DgLv-o0ikrN/",
+   "dest": false,
+   "rx": 42
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Esta batalla la damos en equipo Para que un pedido salga de…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/holasharf/posts/pfbid02qEyMA6MqVhJWFrQPA425CwaWW1d8MSkphMK9iUJnfEUpRd8W6W44D1yymgRjSeNWl",
+   "dest": false,
+   "rx": 7
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "When the curtain falls, another journey begins.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_china-shanghai-international-arts-festival-activity-7531507014963982337-EShr",
+   "dest": false,
+   "rx": 181
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "When the curtain falls, another journey begins.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2474037973422315/",
+   "dest": false,
+   "rx": 162
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-25",
+   "t": "Be ready to energise the future!",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02JRkPZS84j6X7hAeABa5G18HLKjFfky2evzp9xY5cnbvZescT4HUxn9cHfzHTHf8Dl",
+   "dest": false,
+   "rx": 129
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-25",
+   "t": "Be ready to energise the future!",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-eesa2026-energystorage-activity-7531552314013339648-onNl",
+   "dest": false,
+   "rx": 117
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "For businesses, the festive season begins long before the…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_logistics-make-moments-matter-activity-7531582533822517248-voo7",
+   "dest": false,
+   "rx": 366
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "For businesses, the festive season begins long before the…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2059517264728392/",
+   "dest": false,
+   "rx": 69
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-11-26",
+   "t": "Does anything beat this view?",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/DgK-0bSFRqE/",
+   "dest": false,
+   "rx": 6320
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Visibility is only the starting point.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/maersk-group_resilience-by-design-activity-7531621257029586944-Qa0T",
+   "dest": false,
+   "rx": 98
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "The future of trade infrastructure in Europe is increasingly…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_how-puma-connects-to-europe-through-rijeka-activity-7531652281331699712-ag9y",
+   "dest": false,
+   "rx": 136
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "Spend less time coordinating your port-to-door logistics…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0JpMbqNcUVR7NFTwZv3EptjVQrMJK9GxGNSVjmpc6ybbeknjYkxzegnfqfggtef8ql",
+   "dest": false,
+   "rx": 131
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Spend less time coordinating your port-to-door logistics…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/maersk-group_unlock-growth-across-imea-with-seamless-inland-activity-7531680710546481152-bBJh",
+   "dest": false,
+   "rx": 25
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "Speculative cold storage build has stopped.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02mRbxDHWfh47CpbAffVYZ8xJrbVi9Zuniy5xJp8xhbh9zyA1JEaSxg8ccEW9Buakzl",
+   "dest": false,
+   "rx": 158
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "¡Ponemos el broche final a tres intensos días en GENERA 2026!",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/bel%C3%A9n-santolaya-rosal%C3%A9n-40b39119a_genera2026-tiba-solar-activity-7531698766660292608-Ib2v",
+   "dest": false,
+   "rx": 48
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Getting freight across the world takes people in a lot of…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/omnilogistics-_omnilogistics-thanksgiving-activity-7531703351462338560-w-7_",
+   "dest": false,
+   "rx": 83
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "What does our impact look like across three of Africa’s major…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dp-world_our-impact-across-africa-activity-7531721348847476736-T444",
+   "dest": false,
+   "rx": 127
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "What does our impact look like across three of Africa’s major…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/DPWorld/posts/pfbid02NBqm2AKzgc5iUxkcnbz3r2xaTBGAo8j3E2xdrVCD1WZBfYNEbKWuW6WLQqZpqks6l",
+   "dest": false,
+   "rx": 228
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "What does it take to keep healthcare products moving around the world?",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dhl_can-you-spot-the-yellow-activity-7531722769462599681-FTjL",
+   "dest": false,
+   "rx": 76
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "En el Día de Acción de Gracias, reconocemos el compromiso, la…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid0pdb7AR5vJBtQxLKyRKUfy3SmPVit8GjPt37vLMzxtjgRxMWjnMUWsMDovmJj18RBl",
+   "dest": false,
+   "rx": 1
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-11-26",
+   "t": "En el Día de Acción de Gracias, reconocemos el compromiso, la…",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/DgNW40zICCw/",
+   "dest": false,
+   "rx": 14
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "En el Día de Acción de Gracias, reconocemos el compromiso, la…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_en-el-d%C3%ADa-de-acci%C3%B3n-de-gracias-reconocemos-activity-7531731438392692738-Pxvc",
+   "dest": false,
+   "rx": 26
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "Black Friday is just around the corner, and many businesses…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/4412172132380310/",
+   "dest": false,
+   "rx": 135
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Si una entrega en Lima se retrasa y aún no tienes una nueva…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.linkedin.com/posts/sharf_aeqltimamilla-experienciadelcliente-sharf-activity-7531734358295138304-9XiF",
+   "dest": false,
+   "rx": 6
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-11-26",
+   "t": "How many did you find?",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgNZQ4kj1Wu/",
+   "dest": false,
+   "rx": 37332
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Hoy se reconoce lo que mueve a las personas y las mercancías.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/fargoline-sa_hoy-se-reconoce-lo-que-mueve-a-las-personas-activity-7531742731673702400-32n5",
+   "dest": false,
+   "rx": 15
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "Hoy se reconoce lo que mueve a las personas y las mercancías.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1186648090720174/",
+   "dest": false,
+   "rx": 9
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "¡El bienestar empieza por cuidarnos!",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2200118104262998/",
+   "dest": false,
+   "rx": 43
+  },
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "La seguridad es parte de nuestra forma de vivir y trabajar.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/ransa_ransamultilatina-ransatecuida-vivimosseguros-activity-7531761755103031296-zUTD",
+   "dest": false,
+   "rx": 226
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "¿Cómo se transforma una operación de 10.000 m² en…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/maersk-group_maersk-maersklatam-alltheway-activity-7531763707530612736-AdGM",
+   "dest": false,
+   "rx": 374
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "ICYMI: At , two of our leaders from Drydocks World discussed…",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/dp-world_adipec2026-activity-7531763813440745474-FykF",
+   "dest": false,
+   "rx": 184
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "Cada operación logística representa una oportunidad para…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid0LWePo1WjsAisebbrXG8eozVHFx4AvWnnuKXtBi8eu9K9JvJggft63MSMJ6LxPZFKl",
+   "dest": false,
+   "rx": 0
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-11-26",
+   "t": "Cada operación logística representa una oportunidad para…",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/DgNzlQSiCV1/",
+   "dest": false,
+   "rx": 5
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Cada operación logística representa una oportunidad para…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_forbislogistics-daedamundialdeltransportesostenible-activity-7531794136946008064-LC54",
+   "dest": false,
+   "rx": 6
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "La semana pasada vivimos nuestra Planeación Estratégica en…",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/tibagroup_onetiba-onetiba-movingexperiences-activity-7531807587969871873-55K5",
+   "dest": false,
+   "rx": 171
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "¿Quieres ser parte de un equipo ágil, colaborativo y retador?",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/sandoval-s%2Ea%2E_dinet-convocatorialaboral-empleabilidad-activity-7531854303817375744-JzVf",
+   "dest": false,
+   "rx": 68
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "f": "2026-11-26",
+   "t": "¿Sabías que nuestros camiones llevan algo más que carga?",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgOezoGIhFE/",
+   "dest": false,
+   "rx": 6
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "FACEBOOK",
+   "f": "2026-11-26",
+   "t": "¿Sabías que nuestros camiones llevan algo más que carga?",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1143568425096014/",
+   "dest": false,
+   "rx": 8
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "f": "2026-11-26",
+   "t": "Un camión no solo mueve carga.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/corporaci%C3%B3n-tli_un-cami%C3%B3n-no-solo-mueve-carga-tambi%C3%A9n-lleva-activity-7531890453504524288-mnOy",
+   "dest": false,
+   "rx": 8
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "Every package has a story.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1489277526416907/",
+   "dest": false,
+   "rx": 82
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "Every package has a story.",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/dp-world_every-package-has-a-story-activity-7531944943796387840--nVu",
+   "dest": false,
+   "rx": 355
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "Our rail service between Zeebrugge in Belgium and Barcelona…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/dp-world_multimodalsolutions-marineservices-activity-7531990505518370816-Ix9Y",
+   "dest": false,
+   "rx": 844
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "35 years ago, we established our long-term presence in Vietnam.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02Upb85Pu7Ai9Jg8LYMfKm6o2L78MhUWpWHChfEfWLPyF7DEQbWY6P8xzWJy3kssDfl",
+   "dest": false,
+   "rx": 1433
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "35 years ago, we established our long-term presence in Vietnam.",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/maersk-group_vietnam-anniversary-supplychain-activity-7531997752306581504-lgN2",
+   "dest": false,
+   "rx": 912
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-11-27",
+   "t": "This year marks our 35th anniversary in Vietnam, but the…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgPQSDSlbU2/",
+   "dest": false,
+   "rx": 2962
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "Love is in the air, every time we see one of our airplanes.",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/dhl/posts/pfbid02mZ91dGb7kGaSJpCPdNzsHrQUeC37G7EeWZ5kv5iCjo5wxkTxxJLrgApUbo4hf5fAl",
+   "dest": false,
+   "rx": 525
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "Nuestro Senior Advisor, Jesus Cuellar, participó en una mesa…",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/tibagroup_movingexperiences-brasil-mercosur-activity-7532077731686318081-U53R",
+   "dest": false,
+   "rx": 47
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "Comercio internacional, transición energética, tecnología y…",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/posts/luce-innovative-technologies_mercosur-vforofutura-logaedstica-ugcPost-7531024458464075776-3Ozb",
+   "dest": false,
+   "rx": 36
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "Elegir un agente certificado OEA no es una formalidad…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid0311LSP8R42DYvXyDQR21pF6UoA1SAji8wNux4Gq2SX9LzuxTuuEHvVM2Sdzy2s3zQl",
+   "dest": false,
+   "rx": 3
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-11-27",
+   "t": "Love is in the air, every time we see one of our airplanes.",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/DgP2ChCgZ9p/",
+   "dest": false,
+   "rx": 580
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "Elegir un agente certificado OEA no es una formalidad…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_forbislogistics-oea-comercioexterior-activity-7532081859917209600-G_N8",
+   "dest": false,
+   "rx": 47
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "It's Black Friday! How many tabs do you have open right now?",
+   "fmt": "Texto/enlace",
+   "url": "https://www.linkedin.com/posts/dhl_its-black-friday-how-many-tabs-do-you-have-activity-7532081988405637120--xQh",
+   "dest": false,
+   "rx": 574
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "Tu cultura, tu gente y tus paisajes nos inspiran a seguir…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/ransa.comercialsa/posts/pfbid02tAFLWECWUCdbc2yE5jk3sxuXxSFbCMuWAe7FKRhgmHLV8JJaC94E4ZZqdTNjVJiDl",
+   "dest": false,
+   "rx": 6
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "¡Únete a nosotros! Participa de nuestra convocatoria y forma…",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/posts/trabajos-mar-timos-s%2Ea%2E_familiatramarsina-tramarsa-siempreprimero-activity-7532101864054644736-DeG8",
+   "dest": false,
+   "rx": 59
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "¡Únete a nosotros! Participa de nuestra convocatoria y forma…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid02Q2yczDN1FdUBdZaXyfsBD2rXDwPHHg8LHMkkxj6bhT84uqYsL42ahjDSAVeMvWiWl",
+   "dest": false,
+   "rx": 13
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-11-27",
+   "t": "Ya sea que quieras enviar un regalo o sacar adelante los…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgQC6bykXId/",
+   "dest": false,
+   "rx": 8
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "Ya sea que quieras enviar un regalo o sacar adelante los…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/holasharf/posts/pfbid02momnvRiv9fNYn7cRTAj6DMFiiGZkRkyAE9WwxGB1cVeg8gGPwd3o31wSZDLuAPVHl",
+   "dest": false,
+   "rx": 5
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "Ready for your holiday to-do list?",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/FedEx/posts/pfbid02mh7Qa4gfX8V4fc9xhgeKP3SpUbCmcg15hmfnpFNEmZ4YxNqE3KLZ3sC1s7wcvpjul",
+   "dest": false,
+   "rx": 336
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-11-27",
+   "t": "Ready for your holiday to-do list?",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgQWfAcjdl2/",
+   "dest": false,
+   "rx": 131
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "f": "2026-11-27",
+   "t": "Así impulsamos puertos más limpios y sostenibles en el Perú.",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgQj0n-OsE3/",
+   "dest": false,
+   "rx": 126
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "BASC PERÚ nos reconoce por 20 años de certificación.",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/sharf_sharf-basc-comercioseguro-activity-7532185599865290753-twLd",
+   "dest": false,
+   "rx": 100
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "¡Transformamos los desafíos logísticos en oportunidades de crecimiento!",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/sandoval-s%2Ea%2E_dinet-ecommerce-logaedstica-activity-7532216691624300544-wGFC",
+   "dest": false,
+   "rx": 50
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "f": "2026-11-27",
+   "t": "La seguridad y la confianza son la base de nuestras…",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/posts/sharf_logaedstica-sharf-reconocimiento-activity-7532256437910175744-aDH9",
+   "dest": false,
+   "rx": 47
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-11-27",
+   "t": "@basc.peru nos reconoce por 20 años de certificación.",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgRMuYjRj_3/",
+   "dest": false,
+   "rx": 77
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-11-27",
+   "t": "BASC PERÚ nos reconoce por 20 años de certificación.",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1421618616409000/",
+   "dest": false,
+   "rx": 20
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-28",
+   "t": "As trade routes shift across Asia-Pacific, project cargo…",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/dp-world_as-trade-routes-shift-across-asia-pacific-activity-7532307494526808065-ZsGk",
+   "dest": false,
+   "rx": 205
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-11-28",
+   "t": "Big business moves start with little moments.",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/posts/fedex_smallbusinesssaturday-activity-7532435660519964672-PI0Q",
+   "dest": false,
+   "rx": 27
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-11-28",
+   "t": "This , we’re celebrating the entrepreneurs, makers and family…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/FedEx/posts/pfbid0zY9HXtPLHmjgMmpJfSdnCpvrnFq9L6hqFvNY59n8YLEfGDkHmmLF7fmfKN4F3ri8l",
+   "dest": false,
+   "rx": 248
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-11-28",
+   "t": "Here’s to the little things that make the big moves possible.",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgSXbHWDyyl/",
+   "dest": false,
+   "rx": 138
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-11-28",
+   "t": "Esperar a llenar un contenedor no siempre es la decisión más…",
+   "fmt": "Texto/enlace",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid02VVuQT7xsYHNiCKHZDh8mYj5LQ2Z29T7VsNCy3U7qhCuRCH2tXvi6pscQkPMZ5U1ul",
+   "dest": false,
+   "rx": 1
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-11-28",
+   "t": "Esperar a llenar un contenedor no siempre es la decisión más…",
+   "fmt": "Carrusel",
+   "url": "https://www.instagram.com/p/DgSa2HkigQ8/",
+   "dest": false,
+   "rx": 7
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-11-28",
+   "t": "Elegir un agente certificado OEA no es una formalidad…",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/forbis-logistics_conviene-espera-a-llenar-un-contenedor-activity-7532443906995724288-1W1V",
+   "dest": false,
+   "rx": 13
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-11-29",
+   "t": "Maersk Lins departs from the land of asados, tango, and…",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgR2SpmuaOo/",
+   "dest": false,
+   "rx": 2295
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-11-29",
+   "t": "Maersk Lins departs from the land of asados, tango, and…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/29951738091089955/",
+   "dest": false,
+   "rx": 1236
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-11-29",
+   "t": "That’s how you go from side hustle to real business overnight…",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/p/DgVj6D3Kory/",
+   "dest": false,
+   "rx": 223
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-11-29",
+   "t": "That’s how you go from side hustle to real business overnight…",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2226673631556325/",
+   "dest": false,
+   "rx": 523
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-11-29",
+   "t": "Global growth depends on local expertise.",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/posts/dp-world_making-cross-border-trade-more-efficient-activity-7532986837083230209-17R0",
+   "dest": false,
+   "rx": 75
+  }
+ ]
+}

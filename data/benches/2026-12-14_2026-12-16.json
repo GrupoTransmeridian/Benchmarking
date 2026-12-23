@@ -1,0 +1,938 @@
+{
+ "desde": "2026-12-14",
+ "hasta": "2026-12-16",
+ "creado": "2026-12-23T15:00:00Z",
+ "fuente": "Claude en Chrome",
+ "cuentas": [
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "seg": 335455,
+   "exacto": true
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "seg": 176827,
+   "exacto": true
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "seg": 3078378,
+   "exacto": true
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "seg": 1758611,
+   "exacto": true
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "seg": 299103,
+   "exacto": true
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "seg": 2588603,
+   "exacto": true
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "seg": 3371725,
+   "exacto": true
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "seg": 388908,
+   "exacto": true
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "seg": 2892330,
+   "exacto": true
+  },
+  {
+   "e": "DP WORLD",
+   "r": "FACEBOOK",
+   "seg": 542708,
+   "exacto": true
+  },
+  {
+   "e": "DP WORLD",
+   "r": "INSTAGRAM",
+   "seg": 11661,
+   "exacto": true
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "seg": 95310,
+   "exacto": true
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "seg": 25393,
+   "exacto": true
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "INSTAGRAM",
+   "seg": 2937,
+   "exacto": true
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "seg": 67591,
+   "exacto": true
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "seg": 27256,
+   "exacto": true
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "seg": 19463,
+   "exacto": true
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "seg": 2653284,
+   "exacto": true
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "seg": 3207078,
+   "exacto": true
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "seg": 568236,
+   "exacto": true
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "seg": 127857,
+   "exacto": true
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 37219,
+   "exacto": true
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "LINKEDIN",
+   "seg": 13752,
+   "exacto": true
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "FACEBOOK",
+   "seg": 2252,
+   "exacto": true
+  },
+  {
+   "e": "TLI GROUP",
+   "r": "INSTAGRAM",
+   "seg": 574,
+   "exacto": true
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "LINKEDIN",
+   "seg": 7496,
+   "exacto": true
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "FACEBOOK",
+   "seg": 3388,
+   "exacto": true
+  },
+  {
+   "e": "NEW TRANSPORT",
+   "r": "INSTAGRAM",
+   "seg": 381,
+   "exacto": true
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "seg": 20672,
+   "exacto": true
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "seg": 8178,
+   "exacto": true
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "seg": 931,
+   "exacto": true
+  },
+  {
+   "e": "SHARF",
+   "r": "LINKEDIN",
+   "seg": 43822,
+   "exacto": true
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "seg": 35124,
+   "exacto": true
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "seg": 26773,
+   "exacto": true
+  },
+  {
+   "e": "COSMOS",
+   "r": "LINKEDIN",
+   "seg": 10410,
+   "exacto": true
+  },
+  {
+   "e": "COSMOS",
+   "r": "FACEBOOK",
+   "seg": 1158,
+   "exacto": true
+  },
+  {
+   "e": "ADUALINK",
+   "r": "LINKEDIN",
+   "seg": 2114,
+   "exacto": true
+  }
+ ],
+ "nota": "Seguidores al 14/12 (cifras exactas).",
+ "total": 78,
+ "posts": [
+  {
+   "e": "RANSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "20 años de certificación BASC",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538326798703484929/",
+   "dest": false
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Convocatoria: mecánico automotriz PDI",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/ransa.comercialsa/posts/pfbid0xewPx3KuzYPi1QeW8DEPuTbME3nUbwrEoMEbGc7SKexeP4KsKmCgxdNhe5jU5T5Pl",
+   "dest": false
+  },
+  {
+   "e": "RANSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: chofer inspector de carros",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/ransa.comercialsa/posts/pfbid0EAwV7Szn7mt4QT8eV1kJ4tBsZZT9qFtne8y7mktgvoAq6M9JykjcdpTpAGLssY3Rl",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "Lo que no se ve detrás de un panel solar",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538241654307262464/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Dos robots de almacén: uno pequeño y otro de 18 m",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538603790065872896/",
+   "dest": true
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Ciao Rome: ¿cuántas vans DHL ves?",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/dhl/posts/pfbid02tqgFUyhFr3SiHy8gHTtYM44SyP1vKD7Ebof15bckacm5xJnxbEYBevBLusB9Gcz5l",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Dos robots de almacén",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1171490459204011/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "POV: por fin llegó (Navidad)",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/2090075718310416/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-12-14",
+   "t": "¿Puedes encontrar el amarillo?",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/Dg7ubDXAB7u/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-12-15",
+   "t": "Dos robots de almacén",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/reel/Dg9310IFcZv/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-12-15",
+   "t": "Ciao Rome: ¿cuántas vans ves?",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/Dg-VNB-jsVW/",
+   "dest": false
+  },
+  {
+   "e": "DHL",
+   "r": "INSTAGRAM",
+   "f": "2026-12-16",
+   "t": "Todo empieza con un clic (Navidad)",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/reel/DhA4DwZRMSn/",
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "2026 is stacked: resumen del año",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538253049429991424/",
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Los regalos navideños ya están en camino",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/FedExLATAM/posts/pfbid02ha49Q1c7Z9JBk4nu9dVN6Lf8qWiqAYCdEt9rV7WZasD4aBrmRQ79M9CHUyrmunu6l",
+   "dest": false
+  },
+  {
+   "e": "FEDEX",
+   "r": "INSTAGRAM",
+   "f": "2026-12-15",
+   "t": "Regalos navideños en camino",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/Dg_Gwhxlym1/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "Nedbank Golf Challenge",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538201478122024960/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Freight forwarding: 90 % de las rutas aéreas",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538604680860483584/",
+   "dest": false
+  },
+  {
+   "e": "DP WORLD",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "4 buques dual-fuel a metanol en Europa",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538875691057115136/",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Convocatoria: supervisor SSOMA (Ilo)",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538754796359446529/",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Convocatoria: supervisor de estados financieros",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538750998027104256/",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "Grupo Tramarsa invita a sus proveedores",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538964921984839680/",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: supervisor SSOMA (Ilo)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid0261d4Zs5P8bjyG38pWhi6My1oCpKH3h5cYkk8Q3sykNEXpBHPa2unGsBsX5HwsYhEl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: supervisor de estados financieros (Miraflores)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid0a2T9QNvSr6RUfakJqP8ZSPTHUXzapocjNWMcHuewxswS9jp7uqLV2jD2JhBNUriSl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: analista sénior de seguridad (Ilo)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid02rQgpHLLDKVJW3WaAGRQ3MpxAkUwsQWyKUZL3A8thaMMMEYGEXd6c4CqnhBtrU1Ccl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: balancero temporal (Paita)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid0ELDsDSWXC7jpFHWGLTeBPhG8ue47JHoh7sJampfnRKpKmw8hykds9CU8wVnUPuNxl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: coordinador de seguridad (Matarani)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid0kYpuu68qWDAWB6UBekw9hyDzbntYzjgnyThLYK6KeW9X3AnuYXGyEhtRcd8VysRVl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: asistente administrativo (Matarani)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid07v9KSBmU5HvZmEkpDzq9tL8ydxvzrA4mzKnsoNbDqxKvpAeoC97mE3VrnZM8XvUSl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: auxiliar administrativo (Matarani)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid05UHDAvNE87KgJWciE6qapPostMEEZSsXo8Vhq9YvCoSVVmrih1XahtweggEopJaql",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: chofer (Ilo)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid02vaUjFGxLa3BxNU6fUWx9cz49URFMyuJpHE1dQf26neEzPsxuzPwKh8w2dF2AktuZl",
+   "dest": false
+  },
+  {
+   "e": "TRAMARSA",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Convocatoria: asistente de adquisiciones (Miraflores)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/TramarsaOficial/posts/pfbid02CBHXFbqHYXtCJVcSP6aEJZQmr5XhLHDSvjFcLp5KRdva6m9Fky6Gq5wAB8Su5mfGl",
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "Testimonio: Oregon Foods",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538226727446175745/",
+   "dest": true
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Oportunidad laboral",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538735900352999424/",
+   "dest": false
+  },
+  {
+   "e": "DINET",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "TMSD: optimiza tus rutas de transporte",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538958749185499136/",
+   "dest": false
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "4 términos clave si importas o exportas",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538624219690139648/",
+   "dest": true
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "464 años de Chancay",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538622222366597120/",
+   "dest": false
+  },
+  {
+   "e": "FARGO",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "¿Qué factor es prioritario para tu negocio?",
+   "fmt": "Encuesta",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538982404657610752/",
+   "dest": false
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "4 términos clave si importas o exportas",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1448776254084850/",
+   "dest": false
+  },
+  {
+   "e": "FARGO",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "464 años de Chancay",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1286798350883315/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "Las disrupciones no siempre se pueden evitar (ES)",
+   "fmt": "",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "Las mejores innovaciones empiezan conversando",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Disruptions cannot always be avoided (EN)",
+   "fmt": "",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "La fiabilidad real: entregas a tiempo",
+   "fmt": "",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Reporte \"Redrawing the Airfreight Map\"",
+   "fmt": "Carrusel PDF",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Gemini: cambios en la red East-West",
+   "fmt": "Video",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "Oportunidades comerciales en la incertidumbre",
+   "fmt": "",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "Premio International Logistics Business of the Year",
+   "fmt": "Carrusel",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "LEGO Maersk: deja tu predicción para 2027",
+   "fmt": "",
+   "url": "https://www.linkedin.com/company/maersk-group/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "Trade opportunities in uncertain times (EN)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02wgNEBqUVfce2T8WdLkHwAQTM2yxSomHh1smvn3dUckiVyKNhXaBNd6ecxUaZeF3rl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "Oportunidades comerciales en la incertidumbre (ES)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0B5WPjEKxy3dfpPTVDVN1pyMCopbdrm1ZEcMopXJ9jBVsUjtcRBnWkNNHr2n8Qy7al",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "Oportunidades comerciales (PT)",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02g9PAcbGin23bNas1sTTSzL324YbjP9hrkWux2po2DTHq9ACMDPLHv3rkAuybLBGRl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "Premio Logistics UK 2026",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0Rd3fwsYHY3jvPcrrJQFga3m9XL5bdrxKVzHDUSF1TT6SZkz9CK7UQ5foGWXG8vVHl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "Intermodal multi carrier",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02SeZk76yJ4eFfb11nbUBRFVnfkLCUPyXhsnfBRa1DTujnudL86Wpa3EMq3mxvaZ5pl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Diciembre decide febrero (Asia Pacific)",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0MkwvRzpkX9WCWLj7Q7cLSmJrroy3mqZg2LEeuXo8VzXfmBkW1UqM2svNYGThkEURl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Las interrupciones no siempre se pueden evitar",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1149013817745619/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "La fiabilidad real: entregas a tiempo",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid032ay6Lkg5A7k3mKUyhGP1jAW8bzRwVcs3rzS77PbbnD2LvuXCYTe2YMzEQF9Bkx8gl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Reporte \"Redrawing the Airfreight Map\"",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid031PctG4RBeE9x5Z4PbSLXCVP95GevZQykCeeMqEnMrrL3o1M5CLF9jEHE6SMLwsJQl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Puerto C-TPAT entre Europa y Asia",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0EoR5XuSQMUycDS1DgWKCtLcvFfoY2GP1Gt9fRrqSfpcNQBRWfxN924iJFeTiHbwxl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Gemini: cambios en la red marítima",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1063035199390056/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Airfreight: tener otra ruta lista (EN)",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid02darhSCUL33Pym6tjdMXt7FBqsS7M8vQV1KLe5c7xk5DYQjPHJcSKg82bksZvuMaTl",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Las disrupciones no siempre se pueden evitar",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/981769831466980/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Más output desde el almacén que ya tienes",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/Maersk/posts/pfbid0RGWqymeezx5gm37cjCy3ypFKBJGtPsunGrWgpb5KpbcfEiTNJbUyfQtAAqc2W9Til",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Las mejores innovaciones empiezan conversando",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1670334008151354/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Camiones eléctricos de contenedores en Shanghái",
+   "fmt": "Reel",
+   "url": "https://www.facebook.com/reel/1879998613029866/",
+   "dest": false
+  },
+  {
+   "e": "MAERSK",
+   "r": "INSTAGRAM",
+   "f": "2026-12-14",
+   "t": "Momentos con delfines en altamar",
+   "fmt": "Reel",
+   "url": "https://www.instagram.com/reel/Dg7rwadsYwy/",
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "30 años en México: fiesta de fin de año",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538717234769301504/",
+   "dest": false
+  },
+  {
+   "e": "TIBA",
+   "r": "LINKEDIN",
+   "f": "2026-12-16",
+   "t": "Repost: 2026, un año histórico para el mercado",
+   "fmt": "Repost",
+   "url": "https://www.linkedin.com/company/tibagroup/posts/?feedView=all",
+   "dest": false
+  },
+  {
+   "e": "OMNI LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-14",
+   "t": "La temporada es para compartir en familia",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538267522953846784/",
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Cada carga tiene su ruta: plan de entrega",
+   "fmt": "Imagen",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538693396090257408/",
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Cada carga tiene su ruta: plan de entrega",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/forbislogistics/posts/pfbid0312S5Rye1P3b8EgLMuneAfSoS7vHGaHBGbNtN8LiwvZ6RpFxEw3snUxm8WVHQ1YUSl",
+   "dest": false
+  },
+  {
+   "e": "FORBIS LOGISTICS",
+   "r": "INSTAGRAM",
+   "f": "2026-12-15",
+   "t": "Cada carga tiene su ruta",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/Dg-0XzYFmak/",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-12-14",
+   "t": "Papá Noel reparte por todo el Perú",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/holasharf/posts/pfbid0dRo28bjCQtjcYKWK6Xc9R543jJpHXd7t5psgocoL2G8HitbR8nssiWU9h2KyQBTdl",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Doom: hay envíos que no pueden esperar",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/holasharf/posts/pfbid029xxq2ENzsLF1wyKkbro4tidhYtQjycpuqde2pcf6yVne3BYmB2wbo7Xav1Hbfpeel",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "FACEBOOK",
+   "f": "2026-12-16",
+   "t": "Doom: deja tu encomienda en un Punto Sharf",
+   "fmt": "Imagen",
+   "url": "https://www.facebook.com/holasharf/posts/pfbid0NDV8TFDz7VsS1YNNxKdLQG89dgDYcoc8bK13G4WrrmDA4fQr3eFajm6GDFV7X5Wxl",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-12-14",
+   "t": "Papá Noel llegó a Sharf",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/Dg8jlbbmisX/",
+   "dest": false
+  },
+  {
+   "e": "SHARF",
+   "r": "INSTAGRAM",
+   "f": "2026-12-16",
+   "t": "Doom: envíos que no pueden esperar",
+   "fmt": "Imagen",
+   "url": "https://www.instagram.com/p/DhAuTgMRDKM/",
+   "dest": false
+  },
+  {
+   "e": "COSMOS",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "Soluciones logísticas para exportación",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538656582050672640/",
+   "dest": false
+  },
+  {
+   "e": "COSMOS",
+   "r": "FACEBOOK",
+   "f": "2026-12-15",
+   "t": "Operación de exportación en patio",
+   "fmt": "Carrusel",
+   "url": "https://www.facebook.com/aihcosmos/posts/pfbid02QoeYuTSqMLz8dZEKYPG9AQEzsvm4oJFthP7Gc4BC6F412YXVeit5Ddx5vaucdohSl",
+   "dest": false
+  },
+  {
+   "e": "ADUALINK",
+   "r": "LINKEDIN",
+   "f": "2026-12-15",
+   "t": "¿Basta el certificado de no manipulación?",
+   "fmt": "",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538611341343772672/",
+   "dest": true
+  }
+ ],
+ "excel": "excels/Bench_RRSS_GT_14-20dic.xlsx",
+ "excelNombre": "Bench RRSS GT · 14-20 dic"
+}
